@@ -6,7 +6,31 @@
     <atom:link href="https://sudanie2.github.io/omihachiman-rss/rss.xml" rel="self" type="application/rss+xml"/>
     <description>近江八幡市に関する各種公式サイトの新着情報をまとめた非公式RSSです。</description>
     <language>ja</language>
-    <lastBuildDate>Sat, 28 Nov 2026 10:28:16 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 07:18:38 +0000</lastBuildDate>
+    <item>
+      <title>お知らせ（2027-azuchare-naiyou.pdf）</title>
+      <link>https://www.zd.ztv.ne.jp/azuchi-cc/2027-azuchare-naiyou.pdf</link>
+      <guid isPermaLink="true">https://www.zd.ztv.ne.jp/azuchi-cc/2027-azuchare-naiyou.pdf</guid>
+      <pubDate>Sun, 29 Nov 2026 16:18:37 +0900</pubDate>
+    </item>
+    <item>
+      <title>お知らせ（2027-azuchare-keikaku.pdf）</title>
+      <link>https://www.zd.ztv.ne.jp/azuchi-cc/2027-azuchare-keikaku.pdf</link>
+      <guid isPermaLink="true">https://www.zd.ztv.ne.jp/azuchi-cc/2027-azuchare-keikaku.pdf</guid>
+      <pubDate>Sun, 29 Nov 2026 16:18:37 +0900</pubDate>
+    </item>
+    <item>
+      <title>お知らせ（2027-azuchare-shinsei.pdf）</title>
+      <link>https://www.zd.ztv.ne.jp/azuchi-cc/2027-azuchare-shinsei.pdf</link>
+      <guid isPermaLink="true">https://www.zd.ztv.ne.jp/azuchi-cc/2027-azuchare-shinsei.pdf</guid>
+      <pubDate>Sun, 29 Nov 2026 16:18:37 +0900</pubDate>
+    </item>
+    <item>
+      <title>【お知らせ】12月1日(火)よりR9.1-3月期新規受付開始</title>
+      <link>https://www.omi8man-kenkofureai.jp/news/detail.php?no=667</link>
+      <guid isPermaLink="true">https://www.omi8man-kenkofureai.jp/news/detail.php?no=667</guid>
+      <pubDate>Sun, 29 Nov 2026 16:18:20 +0900</pubDate>
+    </item>
     <item>
       <title>【お知らせ】12月1日(火)よりR9年1月~3月期 教室新規受付開始</title>
       <link>https://www.omi8man-kenkofureai.jp/news/detail.php?no=666</link>
@@ -2386,30 +2410,6 @@
       <link>https://8cci.com/topics/2026/122272/</link>
       <guid isPermaLink="true">https://8cci.com/topics/2026/122272/</guid>
       <pubDate>Thu, 10 Sep 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>地域で若者を応援しよう！！はじめてのユースワーク講習会を開催しました</title>
-      <link>https://since.or.jp/news/10981/</link>
-      <guid isPermaLink="true">https://since.or.jp/news/10981/</guid>
-      <pubDate>Wed, 09 Sep 2026 07:30:02 +0000</pubDate>
-    </item>
-    <item>
-      <title>フリースクールSinceへの視察について</title>
-      <link>https://since.or.jp/news/10993/</link>
-      <guid isPermaLink="true">https://since.or.jp/news/10993/</guid>
-      <pubDate>Wed, 09 Sep 2026 00:14:43 +0000</pubDate>
-    </item>
-    <item>
-      <title>【活動報告】共栄大学の学生8名を2泊3日の研修で受け入れました</title>
-      <link>https://since.or.jp/news/10991/</link>
-      <guid isPermaLink="true">https://since.or.jp/news/10991/</guid>
-      <pubDate>Tue, 08 Sep 2026 23:52:38 +0000</pubDate>
-    </item>
-    <item>
-      <title>【近江八幡市】充実の屋台メニューに、飛び入り参加もOKなライブステージも。9月13日に「宮内フェスタ2026」が催される予定です</title>
-      <link>https://higashiomi-omihachiman.goguynet.jp/2026/09/09/festa-3/</link>
-      <guid isPermaLink="true">https://higashiomi-omihachiman.goguynet.jp/2026/09/09/festa-3/</guid>
-      <pubDate>Tue, 08 Sep 2026 21:39:13 +0000</pubDate>
     </item>
   </channel>
 </rss>
