@@ -6,7 +6,7 @@
     <atom:link href="https://sudanie2.github.io/omihachiman-rss/rss.xml" rel="self" type="application/rss+xml"/>
     <description>近江八幡市に関する各種公式サイトの新着情報をまとめた非公式RSSです。</description>
     <language>ja</language>
-    <lastBuildDate>Mon, 30 Nov 2026 15:23:46 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 21:21:09 +0000</lastBuildDate>
     <item>
       <title>近江八幡で台湾の障害者アーティストが制作活動　旅の体験を作品に</title>
       <link>https://omihachiman.keizai.biz/headline/221/</link>
@@ -218,15 +218,15 @@
       <pubDate>Sat, 21 Nov 2026 00:00:00 +0900</pubDate>
     </item>
     <item>
-      <title>【絶賛販売中】沖縄のウタ拝2027 近江八幡市公演</title>
-      <link>https://www.city.omihachiman.lg.jp/event/42823.html</link>
-      <guid isPermaLink="true">https://www.city.omihachiman.lg.jp/event/42823.html</guid>
-      <pubDate>Fri, 20 Nov 2026 18:00:00 +0900</pubDate>
-    </item>
-    <item>
       <title>【好評販売中】新春恒例 上方落語 桂米朝一門会</title>
       <link>https://www.city.omihachiman.lg.jp/event/42802.html</link>
       <guid isPermaLink="true">https://www.city.omihachiman.lg.jp/event/42802.html</guid>
+      <pubDate>Fri, 20 Nov 2026 18:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>【絶賛販売中】沖縄のウタ拝2027 近江八幡市公演</title>
+      <link>https://www.city.omihachiman.lg.jp/event/42823.html</link>
+      <guid isPermaLink="true">https://www.city.omihachiman.lg.jp/event/42823.html</guid>
       <pubDate>Fri, 20 Nov 2026 18:00:00 +0900</pubDate>
     </item>
     <item>
