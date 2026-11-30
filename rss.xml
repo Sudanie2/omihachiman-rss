@@ -6,7 +6,13 @@
     <atom:link href="https://sudanie2.github.io/omihachiman-rss/rss.xml" rel="self" type="application/rss+xml"/>
     <description>近江八幡市に関する各種公式サイトの新着情報をまとめた非公式RSSです。</description>
     <language>ja</language>
-    <lastBuildDate>Mon, 30 Nov 2026 11:37:44 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 15:23:46 +0000</lastBuildDate>
+    <item>
+      <title>近江八幡で台湾の障害者アーティストが制作活動　旅の体験を作品に</title>
+      <link>https://omihachiman.keizai.biz/headline/221/</link>
+      <guid isPermaLink="true">https://omihachiman.keizai.biz/headline/221/</guid>
+      <pubDate>Mon, 30 Nov 2026 23:34:23 +0900</pubDate>
+    </item>
     <item>
       <title>テレはち（11月第5週）子ども・若者育成支援事業、図書館を使った調べる学習コンクール</title>
       <link>https://www.youtube.com/watch?v=G4rUaIuunPg</link>
@@ -18,6 +24,12 @@
       <link>https://www.city.omihachiman.lg.jp/news/42818.html</link>
       <guid isPermaLink="true">https://www.city.omihachiman.lg.jp/news/42818.html</guid>
       <pubDate>Mon, 30 Nov 2026 12:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>市民共生センター1月に開催するイベントのご案内</title>
+      <link>https://www.city.omihachiman.lg.jp/soshiki/shougai/center/event/42794.html</link>
+      <guid isPermaLink="true">https://www.city.omihachiman.lg.jp/soshiki/shougai/center/event/42794.html</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0900</pubDate>
     </item>
     <item>
       <title>令和8年度第2回行政改革推進委員会を開催します。</title>
@@ -2397,18 +2409,6 @@
       <title>農業振興地域制度について</title>
       <link>https://www.city.omihachiman.lg.jp/shigoto/sangyo/4/2693.html</link>
       <guid isPermaLink="true">https://www.city.omihachiman.lg.jp/shigoto/sangyo/4/2693.html</guid>
-      <pubDate>Thu, 10 Sep 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>令和8年度 第1回 近江八幡市廃棄物減量等推進審議会</title>
-      <link>https://www.city.omihachiman.lg.jp/soshiki/kankyo/gyousei/kihonkeikaku/gennryosingikai/reiwarokunendo_2/42178.html</link>
-      <guid isPermaLink="true">https://www.city.omihachiman.lg.jp/soshiki/kankyo/gyousei/kihonkeikaku/gennryosingikai/reiwarokunendo_2/42178.html</guid>
-      <pubDate>Thu, 10 Sep 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>腸管出血性大腸菌感染症多発警報の発令について</title>
-      <link>https://www.city.omihachiman.lg.jp/iryo/iryo/3/19052.html</link>
-      <guid isPermaLink="true">https://www.city.omihachiman.lg.jp/iryo/iryo/3/19052.html</guid>
       <pubDate>Thu, 10 Sep 2026 00:00:00 +0900</pubDate>
     </item>
   </channel>
