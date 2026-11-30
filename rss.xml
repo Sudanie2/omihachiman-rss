@@ -6,7 +6,7 @@
     <atom:link href="https://sudanie2.github.io/omihachiman-rss/rss.xml" rel="self" type="application/rss+xml"/>
     <description>近江八幡市に関する各種公式サイトの新着情報をまとめた非公式RSSです。</description>
     <language>ja</language>
-    <lastBuildDate>Mon, 30 Nov 2026 08:09:04 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 11:37:44 +0000</lastBuildDate>
     <item>
       <title>テレはち（11月第5週）子ども・若者育成支援事業、図書館を使った調べる学習コンクール</title>
       <link>https://www.youtube.com/watch?v=G4rUaIuunPg</link>
@@ -18,6 +18,12 @@
       <link>https://www.city.omihachiman.lg.jp/news/42818.html</link>
       <guid isPermaLink="true">https://www.city.omihachiman.lg.jp/news/42818.html</guid>
       <pubDate>Mon, 30 Nov 2026 12:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>令和8年度第2回行政改革推進委員会を開催します。</title>
+      <link>https://www.city.omihachiman.lg.jp/soshiki/gyosei/4/42805.html</link>
+      <guid isPermaLink="true">https://www.city.omihachiman.lg.jp/soshiki/gyosei/4/42805.html</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0900</pubDate>
     </item>
     <item>
       <title>お知らせ（2027-azuchare-naiyou.pdf）</title>
@@ -198,6 +204,18 @@
       <link>https://www.city.omihachiman.lg.jp/kanko/rekishi/1/42793.html</link>
       <guid isPermaLink="true">https://www.city.omihachiman.lg.jp/kanko/rekishi/1/42793.html</guid>
       <pubDate>Sat, 21 Nov 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>【絶賛販売中】沖縄のウタ拝2027 近江八幡市公演</title>
+      <link>https://www.city.omihachiman.lg.jp/event/42823.html</link>
+      <guid isPermaLink="true">https://www.city.omihachiman.lg.jp/event/42823.html</guid>
+      <pubDate>Fri, 20 Nov 2026 18:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>【好評販売中】新春恒例 上方落語 桂米朝一門会</title>
+      <link>https://www.city.omihachiman.lg.jp/event/42802.html</link>
+      <guid isPermaLink="true">https://www.city.omihachiman.lg.jp/event/42802.html</guid>
+      <pubDate>Fri, 20 Nov 2026 18:00:00 +0900</pubDate>
     </item>
     <item>
       <title>令和9年1月保育施設入所募集人数のお知らせ</title>
@@ -2391,24 +2409,6 @@
       <title>腸管出血性大腸菌感染症多発警報の発令について</title>
       <link>https://www.city.omihachiman.lg.jp/iryo/iryo/3/19052.html</link>
       <guid isPermaLink="true">https://www.city.omihachiman.lg.jp/iryo/iryo/3/19052.html</guid>
-      <pubDate>Thu, 10 Sep 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>近江八幡市教育振興基本計画策定委員会について</title>
-      <link>https://www.city.omihachiman.lg.jp/soshiki/kyoiku_somu/osirase/41725.html</link>
-      <guid isPermaLink="true">https://www.city.omihachiman.lg.jp/soshiki/kyoiku_somu/osirase/41725.html</guid>
-      <pubDate>Thu, 10 Sep 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>乳児のいる家庭におむつを届けます</title>
-      <link>https://www.city.omihachiman.lg.jp/news/27027.html</link>
-      <guid isPermaLink="true">https://www.city.omihachiman.lg.jp/news/27027.html</guid>
-      <pubDate>Thu, 10 Sep 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>消費者教育出前講座 (R8.9.4_開催報告・NPO法人しが盲ろう者友の会)</title>
-      <link>https://www.city.omihachiman.lg.jp/soshiki/jinken/shohi/demaekoza/42483.html</link>
-      <guid isPermaLink="true">https://www.city.omihachiman.lg.jp/soshiki/jinken/shohi/demaekoza/42483.html</guid>
       <pubDate>Thu, 10 Sep 2026 00:00:00 +0900</pubDate>
     </item>
   </channel>
