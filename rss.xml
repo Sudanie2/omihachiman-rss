@@ -6,7 +6,13 @@
     <atom:link href="https://sudanie2.github.io/omihachiman-rss/rss.xml" rel="self" type="application/rss+xml"/>
     <description>近江八幡市に関する各種公式サイトの新着情報をまとめた非公式RSSです。</description>
     <language>ja</language>
-    <lastBuildDate>Sun, 29 Nov 2026 07:18:38 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 03:27:20 +0000</lastBuildDate>
+    <item>
+      <title>第70回近江八幡市美術展覧会(12月2日から12月6日まで)入選作品を展示しています</title>
+      <link>https://www.city.omihachiman.lg.jp/news/42818.html</link>
+      <guid isPermaLink="true">https://www.city.omihachiman.lg.jp/news/42818.html</guid>
+      <pubDate>Mon, 30 Nov 2026 12:00:00 +0900</pubDate>
+    </item>
     <item>
       <title>お知らせ（2027-azuchare-naiyou.pdf）</title>
       <link>https://www.zd.ztv.ne.jp/azuchi-cc/2027-azuchare-naiyou.pdf</link>
@@ -30,6 +36,12 @@
       <link>https://www.omi8man-kenkofureai.jp/news/detail.php?no=667</link>
       <guid isPermaLink="true">https://www.omi8man-kenkofureai.jp/news/detail.php?no=667</guid>
       <pubDate>Sun, 29 Nov 2026 16:18:20 +0900</pubDate>
+    </item>
+    <item>
+      <title>【報告】近江八幡市災害ボランティアセンター 本部・サテライト設置運営訓練を実施しました。</title>
+      <link>https://ohshakyo.or.jp/pages/140/detail=1/b_id=820/r_id=302/</link>
+      <guid isPermaLink="true">https://ohshakyo.or.jp/pages/140/detail=1/b_id=820/r_id=302/</guid>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 +0900</pubDate>
     </item>
     <item>
       <title>【お知らせ】12月1日(火)よりR9年1月~3月期 教室新規受付開始</title>
@@ -78,6 +90,12 @@
       <link>https://www.city.omihachiman.lg.jp/news/27608.html</link>
       <guid isPermaLink="false">https://www.city.omihachiman.lg.jp/news/27608.html#20261127</guid>
       <pubDate>Fri, 27 Nov 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>滋賀県全域にインフルエンザ注意報が発令されました</title>
+      <link>https://www.city.omihachiman.lg.jp/news/26281.html</link>
+      <guid isPermaLink="false">https://www.city.omihachiman.lg.jp/news/26281.html#20261126</guid>
+      <pubDate>Thu, 26 Nov 2026 17:00:00 +0900</pubDate>
     </item>
     <item>
       <title>【応募受付中！】思いを作品にしよう  参加型アートプロジェクト</title>
@@ -2391,24 +2409,6 @@
       <title>地方税法に基づく公示送達(課税通知以外)</title>
       <link>https://www.city.omihachiman.lg.jp/soshiki/shuno/41814.html</link>
       <guid isPermaLink="true">https://www.city.omihachiman.lg.jp/soshiki/shuno/41814.html</guid>
-      <pubDate>Thu, 10 Sep 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>ヤングケアラー相談窓口</title>
-      <link>https://www.city.omihachiman.lg.jp/soshiki/shien/31204.html</link>
-      <guid isPermaLink="true">https://www.city.omihachiman.lg.jp/soshiki/shien/31204.html</guid>
-      <pubDate>Thu, 10 Sep 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>女性相談窓口</title>
-      <link>https://www.city.omihachiman.lg.jp/soshiki/shien/42207.html</link>
-      <guid isPermaLink="true">https://www.city.omihachiman.lg.jp/soshiki/shien/42207.html</guid>
-      <pubDate>Thu, 10 Sep 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>令和８年熊本地震災害支援金へのご協力のお願い</title>
-      <link>https://8cci.com/topics/2026/122272/</link>
-      <guid isPermaLink="true">https://8cci.com/topics/2026/122272/</guid>
       <pubDate>Thu, 10 Sep 2026 00:00:00 +0900</pubDate>
     </item>
   </channel>
