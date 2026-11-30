@@ -6,7 +6,13 @@
     <atom:link href="https://sudanie2.github.io/omihachiman-rss/rss.xml" rel="self" type="application/rss+xml"/>
     <description>近江八幡市に関する各種公式サイトの新着情報をまとめた非公式RSSです。</description>
     <language>ja</language>
-    <lastBuildDate>Mon, 30 Nov 2026 21:21:09 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 23:27:21 +0000</lastBuildDate>
+    <item>
+      <title>【近江八幡市】重要文化財や県指定文化財の発掘品を展示する特別陳列Ⅵ「滋賀の縄文・弥生・古墳時代」が、安土城考古博物館で開催中</title>
+      <link>https://higashiomi-omihachiman.goguynet.jp/2026/12/01/jyoumon/</link>
+      <guid isPermaLink="true">https://higashiomi-omihachiman.goguynet.jp/2026/12/01/jyoumon/</guid>
+      <pubDate>Mon, 30 Nov 2026 21:39:49 +0000</pubDate>
+    </item>
     <item>
       <title>近江八幡で台湾の障害者アーティストが制作活動　旅の体験を作品に</title>
       <link>https://omihachiman.keizai.biz/headline/221/</link>
@@ -2403,12 +2409,6 @@
       <title>地域計画の策定に向けて</title>
       <link>https://www.city.omihachiman.lg.jp/shigoto/sangyo/4/26035.html</link>
       <guid isPermaLink="true">https://www.city.omihachiman.lg.jp/shigoto/sangyo/4/26035.html</guid>
-      <pubDate>Thu, 10 Sep 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>農業振興地域制度について</title>
-      <link>https://www.city.omihachiman.lg.jp/shigoto/sangyo/4/2693.html</link>
-      <guid isPermaLink="true">https://www.city.omihachiman.lg.jp/shigoto/sangyo/4/2693.html</guid>
       <pubDate>Thu, 10 Sep 2026 00:00:00 +0900</pubDate>
     </item>
   </channel>
