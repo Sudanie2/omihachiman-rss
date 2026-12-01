@@ -6,7 +6,7 @@
     <atom:link href="https://sudanie2.github.io/omihachiman-rss/rss.xml" rel="self" type="application/rss+xml"/>
     <description>近江八幡市に関する各種公式サイトの新着情報をまとめた非公式RSSです。</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 01 Dec 2026 10:51:22 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 16:02:28 +0000</lastBuildDate>
     <item>
       <title>近江八幡のスタジアムでクリスマスイベント　サンタスクールやクラフト体験も</title>
       <link>https://omihachiman.keizai.biz/headline/222/</link>
@@ -462,6 +462,12 @@
       <link>https://www.city.omihachiman.lg.jp/bosyu/24019.html</link>
       <guid isPermaLink="true">https://www.city.omihachiman.lg.jp/bosyu/24019.html</guid>
       <pubDate>Fri, 13 Nov 2026 08:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>令和8年度税制改正について</title>
+      <link>https://www.city.omihachiman.lg.jp/soshiki/zeimu/9/42579.html</link>
+      <guid isPermaLink="true">https://www.city.omihachiman.lg.jp/soshiki/zeimu/9/42579.html</guid>
+      <pubDate>Fri, 13 Nov 2026 00:00:00 +0900</pubDate>
     </item>
     <item>
       <title>11/14のあづち信長まつりは、予定通り開催します。</title>
@@ -2403,12 +2409,6 @@
       <title>野生イノシシを見つけたら(豚コレラの擬似患畜発生に伴う情報提供)</title>
       <link>https://www.city.omihachiman.lg.jp/soshiki/nogyou_shinko/nougyou/gaijyu/1470.html</link>
       <guid isPermaLink="true">https://www.city.omihachiman.lg.jp/soshiki/nogyou_shinko/nougyou/gaijyu/1470.html</guid>
-      <pubDate>Thu, 10 Sep 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>全国地域安全運動の取組について</title>
-      <link>https://www.city.omihachiman.lg.jp/kurashi/anzen/7/28580.html</link>
-      <guid isPermaLink="true">https://www.city.omihachiman.lg.jp/kurashi/anzen/7/28580.html</guid>
       <pubDate>Thu, 10 Sep 2026 00:00:00 +0900</pubDate>
     </item>
   </channel>
