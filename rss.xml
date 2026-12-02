@@ -6,7 +6,7 @@
     <atom:link href="https://sudanie2.github.io/omihachiman-rss/rss.xml" rel="self" type="application/rss+xml"/>
     <description>近江八幡市に関する各種公式サイトの新着情報をまとめた非公式RSSです。</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 02 Dec 2026 02:16:32 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 05:48:12 +0000</lastBuildDate>
     <item>
       <title>濃霧にご注意を</title>
       <link>https://azuchi-museum.blogspot.com/2026/12/122-100m-httpswww.html</link>
@@ -30,6 +30,12 @@
       <link>https://higashiomi-omihachiman.goguynet.jp/2026/12/01/jyoumon/</link>
       <guid isPermaLink="true">https://higashiomi-omihachiman.goguynet.jp/2026/12/01/jyoumon/</guid>
       <pubDate>Mon, 30 Nov 2026 21:39:49 +0000</pubDate>
+    </item>
+    <item>
+      <title>令和8年度第2回 看護職・介護職のスキルアップ研修会を開催しました</title>
+      <link>https://www.city.omihachiman.lg.jp/soshiki/kaigo/keikaku/42792.html</link>
+      <guid isPermaLink="true">https://www.city.omihachiman.lg.jp/soshiki/kaigo/keikaku/42792.html</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0900</pubDate>
     </item>
     <item>
       <title>市民共生センター臨時休館のお知らせ</title>
@@ -2403,12 +2409,6 @@
       <title>社会資本総合整備計画</title>
       <link>https://www.city.omihachiman.lg.jp/kurashi/suido/1/gesuikeikaku/29862.html</link>
       <guid isPermaLink="true">https://www.city.omihachiman.lg.jp/kurashi/suido/1/gesuikeikaku/29862.html</guid>
-      <pubDate>Thu, 10 Sep 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>福祉避難所について</title>
-      <link>https://www.city.omihachiman.lg.jp/soshiki/hukushi_seisaku/chiikihukushi/hinan/1513.html</link>
-      <guid isPermaLink="true">https://www.city.omihachiman.lg.jp/soshiki/hukushi_seisaku/chiikihukushi/hinan/1513.html</guid>
       <pubDate>Thu, 10 Sep 2026 00:00:00 +0900</pubDate>
     </item>
   </channel>
