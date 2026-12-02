@@ -17,6 +17,7 @@
   - 安土文芸の郷 事業・活動のご報告
   - ヴォーリズ遺産を守る市民の会(WordPress.comのブログ。要約は保存しない)
   - 特定非営利活動法人Since(お知らせ。要約は保存しない)
+  - 京都新聞デジタル(公式RSS。近江八幡に関する言葉を含む題名だけ。要約は保存しない)
 
 配信形式はサイトによって異なる(RSS 2.0 / RSS 1.0(RDF) / Atom)ため、
 形式を問わず記事を取り出せるようにしている。
@@ -132,6 +133,18 @@ def extract_link(item):
     return None
 
 
+def title_matches(title_filter, title: str) -> bool:
+    """
+    タイトルが絞り込みの言葉に当てはまるか。
+    title_filter は、None(絞り込まない)・1つの言葉・言葉のリストのいずれか。
+    リストの場合は、どれか1つでも含まれていれば採用する。
+    """
+    if not title_filter:
+        return True
+    words = [title_filter] if isinstance(title_filter, str) else list(title_filter)
+    return any(w in title for w in words)
+
+
 def process_source(source, known, seen_links):
     """1つのRSSソースを処理し、新着itemsと既知キー更新を返す"""
     base = f"{urlparse(source['url']).scheme}://{urlparse(source['url']).netloc}"
@@ -167,7 +180,7 @@ def process_source(source, known, seen_links):
 
         if link in known or link in seen_links:
             continue
-        if source["title_filter"] and source["title_filter"] not in title:
+        if not title_matches(source["title_filter"], title):
             continue
 
         # 配信元に日付が無い場合も、収集時刻を固定で入れる。
