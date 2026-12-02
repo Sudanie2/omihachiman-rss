@@ -60,6 +60,16 @@ RSS_SOURCES = [
         "title_filter": None,
     },
     {
+        "name": "京都新聞デジタル",
+        # 京都新聞社が公式に配信している総合RSS(直近20件ほど)。
+        # 近江八幡に関係する言葉を含む題名だけを採用する。
+        # 同社のサイトは「リンクは原則自由。当社サイトへのリンクと分かる表示をする」としているため、
+        # 題名・リンク・出典名だけを載せ、要約や写真は保存しない。
+        "url": "https://www.kyoto-np.co.jp/list/feed/rss",
+        "title_filter": ["近江八幡", "安土城", "沖島", "八幡堀", "日牟禮", "日牟礼", "ヴォーリズ"],
+        "no_summary": True,
+    },
+    {
         "name": "安土文芸の郷",
         "url": "http://bungei.or.jp/files/rss/block6.xml",  # ニュース＆お知らせ
         "title_filter": None,
