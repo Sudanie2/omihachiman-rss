@@ -6,12 +6,36 @@
     <atom:link href="https://sudanie2.github.io/omihachiman-rss/rss.xml" rel="self" type="application/rss+xml"/>
     <description>近江八幡市に関する各種公式サイトの新着情報をまとめた非公式RSSです。</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 03 Dec 2026 00:30:37 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 07:06:45 +0000</lastBuildDate>
+    <item>
+      <title>【12/24開催】八幡堀の水上イベント「サンタ de SUP」開催のご案内</title>
+      <link>https://www.omi8.com/event/detail_1299.html</link>
+      <guid isPermaLink="true">https://www.omi8.com/event/detail_1299.html</guid>
+      <pubDate>Thu, 03 Dec 2026 07:06:06 +0000</pubDate>
+    </item>
+    <item>
+      <title>滋賀県近江八幡市が美術展　京都新聞賞受賞は西川伸一さん「青空に伸びる」【受賞者一覧付き】</title>
+      <link>https://www.kyoto-np.co.jp/articles/-/1837577</link>
+      <guid isPermaLink="true">https://www.kyoto-np.co.jp/articles/-/1837577</guid>
+      <pubDate>Thu, 03 Dec 2026 16:00:00 +0900</pubDate>
+    </item>
     <item>
       <title>滋賀県近江八幡市で障害者らの書道展　楽しみながらしたためた絵画風の文字</title>
       <link>https://www.kyoto-np.co.jp/articles/-/1837197</link>
       <guid isPermaLink="true">https://www.kyoto-np.co.jp/articles/-/1837197</guid>
       <pubDate>Thu, 03 Dec 2026 05:45:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>第11回図書館を使った調べる学習コンクール作品展示会のおしらせ</title>
+      <link>https://library.city.omihachiman.shiga.jp/event/?id=27</link>
+      <guid isPermaLink="true">https://library.city.omihachiman.shiga.jp/event/?id=27</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>会員限定！参加者募集！八幡堀にサンタがSUPでやってくる！？「サンタ de SUP」開催のお知らせ｜お知らせ</title>
+      <link>https://www.omi8.com/news/detail_63.html</link>
+      <guid isPermaLink="true">https://www.omi8.com/news/detail_63.html</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0900</pubDate>
     </item>
     <item>
       <title>滋賀県近江八幡市議選の立候補予定者説明会を27年2月に実施へ　任期満了に伴う選挙、投開票は4月</title>
@@ -2384,30 +2408,6 @@
       <guid isPermaLink="true">https://omihachiman.media-streaming.jp/recording/meeting/list/335</guid>
       <pubDate>Mon, 14 Sep 2026 00:00:00 +0900</pubDate>
       <description>令和８年第３回（９月）近江八幡市議会定例会</description>
-    </item>
-    <item>
-      <title>JR西日本「TWILIGHT EXPRESS 瑞風」をみんなでお迎えしよう！</title>
-      <link>https://www.city.omihachiman.lg.jp/soshiki/kanko_seisaku/osirase/42383.html</link>
-      <guid isPermaLink="true">https://www.city.omihachiman.lg.jp/soshiki/kanko_seisaku/osirase/42383.html</guid>
-      <pubDate>Mon, 14 Sep 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>＜3館・3県連携講演会 大盛況 ＞ 滋賀県と岐阜県、福井県は、3県連携として、様々な連携した取組を進めています その中で…</title>
-      <link>https://azuchi-museum.blogspot.com/2026/09/33-3-33-913-httpswww.html</link>
-      <guid isPermaLink="true">https://azuchi-museum.blogspot.com/2026/09/33-3-33-913-httpswww.html</guid>
-      <pubDate>Sun, 13 Sep 2026 14:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>秋の八幡山ロープウェー 紅葉路と竹灯り</title>
-      <link>https://www.ohmitetudo.co.jp/ropeway/icoico/event/autumn2026</link>
-      <guid isPermaLink="true">https://www.ohmitetudo.co.jp/ropeway/icoico/event/autumn2026</guid>
-      <pubDate>Sat, 12 Sep 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>市長が地域おこし協力隊のワークショップを体験（文化振興）</title>
-      <link>https://www.youtube.com/watch?v=-SNXEkcaDi8</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=-SNXEkcaDi8</guid>
-      <pubDate>Fri, 11 Sep 2026 18:14:05 +0900</pubDate>
     </item>
   </channel>
 </rss>
