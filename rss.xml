@@ -6,7 +6,13 @@
     <atom:link href="https://sudanie2.github.io/omihachiman-rss/rss.xml" rel="self" type="application/rss+xml"/>
     <description>近江八幡市に関する各種公式サイトの新着情報をまとめた非公式RSSです。</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 04 Dec 2026 03:14:49 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 05:17:18 +0000</lastBuildDate>
+    <item>
+      <title>【かわらミュージアム企画展】やすようごアートフェスタを開催!</title>
+      <link>https://www.omihachiman-shiryoukan-kawara.jp/news/%e3%80%90%e3%81%8b%e3%82%8f%e3%82%89%e3%83%9f%e3%83%a5%e3%83%bc%e3%82%b8%e3%82%a2%e3%83%a0%e4%bc%81%e7%94%bb%e5%b1%95%e3%80%91%e3%82%84%e3%81%99%e3%82%88%e3%81%86%e3%81%94%e3%82%a2%e3%83%bc%e3%83%88/</link>
+      <guid isPermaLink="true">https://www.omihachiman-shiryoukan-kawara.jp/news/%e3%80%90%e3%81%8b%e3%82%8f%e3%82%89%e3%83%9f%e3%83%a5%e3%83%bc%e3%82%b8%e3%82%a2%e3%83%a0%e4%bc%81%e7%94%bb%e5%b1%95%e3%80%91%e3%82%84%e3%81%99%e3%82%88%e3%81%86%e3%81%94%e3%82%a2%e3%83%bc%e3%83%88/</guid>
+      <pubDate>Fri, 04 Dec 2026 03:49:34 +0000</pubDate>
+    </item>
     <item>
       <title>【12/24開催】八幡堀の水上イベント「サンタ de SUP」開催のご案内</title>
       <link>https://www.omi8.com/event/detail_1299.html</link>
@@ -2401,12 +2407,6 @@
       <link>https://omihachiman.keizai.biz/headline/202/</link>
       <guid isPermaLink="true">https://omihachiman.keizai.biz/headline/202/</guid>
       <pubDate>Mon, 14 Sep 2026 16:19:21 +0900</pubDate>
-    </item>
-    <item>
-      <title>近江八幡市地域おこし協力隊(文化芸術部門)について紹介します</title>
-      <link>https://www.city.omihachiman.lg.jp/news/42503.html</link>
-      <guid isPermaLink="true">https://www.city.omihachiman.lg.jp/news/42503.html</guid>
-      <pubDate>Mon, 14 Sep 2026 08:30:00 +0900</pubDate>
     </item>
   </channel>
 </rss>
