@@ -60,6 +60,14 @@ RSS_SOURCES = [
         "title_filter": None,
     },
     {
+        "name": "おきしまポータル",
+        # 沖島の情報サイト(WordPress)。通船「おきしま」の運航のお知らせ(NEWS)などが載る。
+        # robots.txt で禁止されていない標準フィードを使う。要約は保存しない。
+        "url": "https://montekite.com/feed/",
+        "title_filter": None,
+        "no_summary": True,
+    },
+    {
         "name": "京都新聞デジタル",
         # 京都新聞社が公式に配信している総合RSS(直近20件ほど)。
         # 近江八幡に関係する言葉を含む題名だけを採用する。
