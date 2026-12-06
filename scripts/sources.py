@@ -242,6 +242,17 @@ LIST_SOURCES = [
             "https://shigaplusone.jp/information/202604_208/",
         ],
     },
+    # 沖島漁業協同組合(沖島のホームページ)の新着情報。
+    # フレーム構成のため、新着情報は right.html にある。「(R8.11.30付)」の和暦の日付と
+    # その直前のリンクから、お知らせを取り出す。robots.txt は無い(404)。
+    # 要約は保存せず、題名・リンク・出典名だけを載せる。
+    {
+        "name": "沖島漁業協同組合",
+        "kind": "era_date_notice",
+        "base": "http://www.biwako-okishima.com",
+        "url": "http://www.biwako-okishima.com/right.html",
+        "min_date": "2026-09-01",
+    },
     # 広報おうみはちまん(市公式サイトの年度ページ)。号ごとに見出しとPDFが並ぶ。
     # マイ広報紙(mykoho.jp)はロボットからのアクセスだと一覧が表示されず、
     # 取得できないことがあるため、市の年度ページから号の追加を検知する。
