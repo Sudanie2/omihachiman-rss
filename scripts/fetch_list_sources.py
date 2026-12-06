@@ -165,7 +165,84 @@ def process_issue_page(source, known, seen):
     return new_items, known_updates
 
 
+def process_era_notice_page(source, known, seen):
+    """
+    「(R8.11.30付)」のように、和暦の日付が各お知らせの下に付いているページ用。
+    日付の直前にある文字付きのリンクを、そのお知らせの題名とリンクにする。
+    同じページ(例: 「秋の沖島」)が毎年更新され、リンク先が変わらないお知らせでも
+    更新のたびに別の記事として扱えるよう、リンクの末尾に「#日付」を付ける。
+    """
+    rp = get_robot_parser(source["base"])
+    if not rp.can_fetch(USER_AGENT, source["url"]):
+        print(f"[{source['name']}] robots.txtでブロックされているため中止します。")
+        return [], {}
+
+    soup = BeautifulSoup(decode_response(fetch_bytes(source["url"])), "html.parser")
+    date_re = re.compile(r"[(（]\s*R\s*(\d{1,2})\s*[.．]\s*(\d{1,2})\s*[.．]\s*(\d{1,2})\s*付\s*[)）]")
+    ts = now_iso()
+    new_items = []
+    known_updates = {}
+    matched = 0
+    min_dt = None
+    if source.get("min_date"):
+        y, mo, d = (int(x) for x in source["min_date"].split("-"))
+        min_dt = datetime(y, mo, d, tzinfo=JST)
+
+    for node in soup.find_all(string=date_re):
+        m = date_re.search(node)
+        # 題名とリンクは、日付と同じ表(table)の中から取る。
+        # (本文中の「詳しくは「…」」のようなリンクや、画像だけのリンクは除く)
+        matched += 1
+        year = 2018 + int(m.group(1))  # 令和n年 = 2018 + n
+        try:
+            pub_dt = datetime(year, int(m.group(2)), int(m.group(3)), tzinfo=JST)
+        except ValueError:
+            continue
+        if min_dt and pub_dt < min_dt:
+            continue
+        a = None
+        title = ""
+        table = node.find_parent("table")
+        if table is not None:
+            for cand in table.find_all("a", href=True):
+                text = cand.get_text("", strip=True)
+                if text and not text.startswith(("「", "『")):
+                    a = cand
+                    break
+            # 題名は、日付と同じ表の文字から日付を除いたもの(リンクの有無によらない)
+            title = date_re.sub("", table.get_text(" ", strip=True))
+            title = re.sub(r"[\s\u3000]+", " ", title).strip()
+        if a is not None:
+            base_url = urljoin(source["url"], a["href"]).split("#")[0]
+        else:
+            # 見出しがリンクになっていないお知らせは、ページ自体を指す
+            # (飾りの画像に付いたリンクは、別のページを指していることがあるため使わない)
+            base_url = source["url"]
+        if not title:
+            title = f"{source['name']}からのお知らせ（{pub_dt.month}月{pub_dt.day}日付）"
+        url = f"{base_url}#{pub_dt.strftime('%Y%m%d')}"
+        if not title or url in known or url in seen:
+            continue
+        seen.add(url)
+        known_updates[url] = {"title": title, "first_seen": ts}
+        new_items.append(
+            {
+                "title": title,
+                "link": url,
+                "source": source["name"],
+                "description": "",
+                "pubDate": pub_dt.strftime("%a, %d %b %Y %H:%M:%S %z"),
+            }
+        )
+
+    if matched == 0:
+        print(f"[{source['name']}] 対象の記事が見つかりません。ページ構造が変わった可能性があります。")
+    return new_items, known_updates
+
+
 def process_source(source, known, seen, session):
+    if source.get("kind") == "era_date_notice":
+        return process_era_notice_page(source, known, seen)
     if source.get("kind") == "issue_pdf":
         return process_issue_page(source, known, seen)
     rp = get_robot_parser(source["base"])
