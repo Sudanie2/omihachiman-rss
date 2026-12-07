@@ -6,7 +6,19 @@
     <atom:link href="https://sudanie2.github.io/omihachiman-rss/rss.xml" rel="self" type="application/rss+xml"/>
     <description>近江八幡市に関する各種公式サイトの新着情報をまとめた非公式RSSです。</description>
     <language>ja</language>
-    <lastBuildDate>Mon, 07 Dec 2026 08:00:28 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 23:52:55 +0000</lastBuildDate>
+    <item>
+      <title>カリーノケールの栽培</title>
+      <link>https://www.youtube.com/watch?v=Z7ajnpteg8g</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=Z7ajnpteg8g</guid>
+      <pubDate>Tue, 08 Dec 2026 08:30:30 +0900</pubDate>
+    </item>
+    <item>
+      <title>カリーノケールのリースサラダ</title>
+      <link>https://www.youtube.com/watch?v=4zc2iexq0A0</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=4zc2iexq0A0</guid>
+      <pubDate>Tue, 08 Dec 2026 08:30:11 +0900</pubDate>
+    </item>
     <item>
       <title>テレはち（12月第1週）近江八幡駅市成人式</title>
       <link>https://www.youtube.com/watch?v=cwoEYoDdiYI</link>
@@ -2395,18 +2407,6 @@
       <link>https://library.city.omihachiman.shiga.jp/index.php?action=pages_view_main&amp;active_action=bbs_view_main_post&amp;post_id=660&amp;block_id=74</link>
       <guid isPermaLink="true">https://library.city.omihachiman.shiga.jp/index.php?action=pages_view_main&amp;active_action=bbs_view_main_post&amp;post_id=660&amp;block_id=74</guid>
       <pubDate>Wed, 16 Sep 2026 00:48:17 +0000</pubDate>
-    </item>
-    <item>
-      <title>Graffer【オンライン申請】を利用した埋蔵文化財包蔵地の照会について</title>
-      <link>https://www.city.omihachiman.lg.jp/soshiki/kanko/4_1/1/42502.html</link>
-      <guid isPermaLink="true">https://www.city.omihachiman.lg.jp/soshiki/kanko/4_1/1/42502.html</guid>
-      <pubDate>Wed, 16 Sep 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>近江八幡市空き家対策に関する協力事業者名簿を活用ください</title>
-      <link>https://www.city.omihachiman.lg.jp/kurashi/sumai/5/26924.html</link>
-      <guid isPermaLink="true">https://www.city.omihachiman.lg.jp/kurashi/sumai/5/26924.html</guid>
-      <pubDate>Wed, 16 Sep 2026 00:00:00 +0900</pubDate>
     </item>
   </channel>
 </rss>
