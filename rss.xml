@@ -6,7 +6,7 @@
     <atom:link href="https://sudanie2.github.io/omihachiman-rss/rss.xml" rel="self" type="application/rss+xml"/>
     <description>近江八幡市に関する各種公式サイトの新着情報をまとめた非公式RSSです。</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 08 Dec 2026 01:58:31 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 07:42:15 +0000</lastBuildDate>
     <item>
       <title>地元民がこっそり教える「安土の正しい休日」。信長のロマンと、私が普段使いする絶品グルメを巡る1日旅</title>
       <link>https://www.omi8.com/stories/detail_178.html</link>
@@ -60,6 +60,12 @@
       <link>https://www.kyoto-np.co.jp/articles/-/1838240</link>
       <guid isPermaLink="true">https://www.kyoto-np.co.jp/articles/-/1838240</guid>
       <pubDate>Fri, 04 Dec 2026 16:20:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>近江八幡市消費生活センター通信 :サブスクリプションの解約トラブルに注意！</title>
+      <link>https://www.city.omihachiman.lg.jp/news/42856.html</link>
+      <guid isPermaLink="true">https://www.city.omihachiman.lg.jp/news/42856.html</guid>
+      <pubDate>Fri, 04 Dec 2026 15:00:00 +0900</pubDate>
     </item>
     <item>
       <title>【かわらミュージアム企画展】やすようごアートフェスタを開催!</title>
@@ -2400,12 +2406,6 @@
       <title>沖島漁協婦人部“湖島婦貴の会” R8年9月20日(日)リニューアルオープン♪</title>
       <link>http://www.biwako-okishima.com/shin-kotobuki.html#20260917</link>
       <guid isPermaLink="true">http://www.biwako-okishima.com/shin-kotobuki.html#20260917</guid>
-      <pubDate>Thu, 17 Sep 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>令和8年度第2回近江八幡市国民健康保険運営協議会を開催します</title>
-      <link>https://www.city.omihachiman.lg.jp/gyosei/kyogi/42527.html</link>
-      <guid isPermaLink="true">https://www.city.omihachiman.lg.jp/gyosei/kyogi/42527.html</guid>
       <pubDate>Thu, 17 Sep 2026 00:00:00 +0900</pubDate>
     </item>
   </channel>
