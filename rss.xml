@@ -6,7 +6,13 @@
     <atom:link href="https://sudanie2.github.io/omihachiman-rss/rss.xml" rel="self" type="application/rss+xml"/>
     <description>近江八幡市に関する各種公式サイトの新着情報をまとめた非公式RSSです。</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 08 Dec 2026 07:42:15 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 10:57:59 +0000</lastBuildDate>
+    <item>
+      <title>安土城跡で小学生向け探訪イベント　大手道や天主跡を歩いて歴史を学ぶ</title>
+      <link>https://omihachiman.keizai.biz/headline/223/</link>
+      <guid isPermaLink="true">https://omihachiman.keizai.biz/headline/223/</guid>
+      <pubDate>Tue, 08 Dec 2026 18:09:51 +0900</pubDate>
+    </item>
     <item>
       <title>地元民がこっそり教える「安土の正しい休日」。信長のロマンと、私が普段使いする絶品グルメを巡る1日旅</title>
       <link>https://www.omi8.com/stories/detail_178.html</link>
@@ -96,6 +102,12 @@
       <link>https://www.kyoto-np.co.jp/articles/-/1837197</link>
       <guid isPermaLink="true">https://www.kyoto-np.co.jp/articles/-/1837197</guid>
       <pubDate>Thu, 03 Dec 2026 05:45:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>12月のコーナー展示（安土館）</title>
+      <link>https://library.city.omihachiman.shiga.jp/tenji/?id=28</link>
+      <guid isPermaLink="true">https://library.city.omihachiman.shiga.jp/tenji/?id=28</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0900</pubDate>
     </item>
     <item>
       <title>第11回図書館を使った調べる学習コンクール作品展示会のおしらせ</title>
@@ -2395,18 +2407,6 @@
       <link>https://www.city.omihachiman.lg.jp/soshiki/hisho_koho/event/27605.html</link>
       <guid isPermaLink="true">https://www.city.omihachiman.lg.jp/soshiki/hisho_koho/event/27605.html</guid>
       <pubDate>Fri, 18 Sep 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>小学校の通学区域の弾力化制度について</title>
-      <link>https://www.city.omihachiman.lg.jp/kosodate/mishugaku/3/3194.html</link>
-      <guid isPermaLink="true">https://www.city.omihachiman.lg.jp/kosodate/mishugaku/3/3194.html</guid>
-      <pubDate>Fri, 18 Sep 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>沖島漁協婦人部“湖島婦貴の会” R8年9月20日(日)リニューアルオープン♪</title>
-      <link>http://www.biwako-okishima.com/shin-kotobuki.html#20260917</link>
-      <guid isPermaLink="true">http://www.biwako-okishima.com/shin-kotobuki.html#20260917</guid>
-      <pubDate>Thu, 17 Sep 2026 00:00:00 +0900</pubDate>
     </item>
   </channel>
 </rss>
