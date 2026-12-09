@@ -6,7 +6,7 @@
     <atom:link href="https://sudanie2.github.io/omihachiman-rss/rss.xml" rel="self" type="application/rss+xml"/>
     <description>近江八幡市に関する各種公式サイトの新着情報をまとめた非公式RSSです。</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 09 Dec 2026 06:45:22 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 11:14:35 +0000</lastBuildDate>
     <item>
       <title>年末年始の運航および冬季運航について</title>
       <link>https://montekite.com/%e5%b9%b4%e6%9c%ab%e5%b9%b4%e5%a7%8b%e3%81%ae%e9%81%8b%e8%88%aa%e3%81%8a%e3%82%88%e3%81%b3%e5%86%ac%e5%ad%a3%e9%81%8b%e8%88%aa%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6/</link>
@@ -54,6 +54,12 @@
       <link>https://www.youtube.com/watch?v=4zc2iexq0A0</link>
       <guid isPermaLink="true">https://www.youtube.com/watch?v=4zc2iexq0A0</guid>
       <pubDate>Tue, 08 Dec 2026 08:30:11 +0900</pubDate>
+    </item>
+    <item>
+      <title>介護保険の給付対象となる福祉用具及び住宅改修の取扱いについて</title>
+      <link>https://www.city.omihachiman.lg.jp/riyoushabetu/koureisha/3/1/42873.html</link>
+      <guid isPermaLink="true">https://www.city.omihachiman.lg.jp/riyoushabetu/koureisha/3/1/42873.html</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0900</pubDate>
     </item>
     <item>
       <title>支払通知書の発送を終了します</title>
@@ -2400,12 +2406,6 @@
       <title>介護保険課 関係リンク集</title>
       <link>https://www.city.omihachiman.lg.jp/mokutekibetu/hoken/kaigohoken/12659.html</link>
       <guid isPermaLink="true">https://www.city.omihachiman.lg.jp/mokutekibetu/hoken/kaigohoken/12659.html</guid>
-      <pubDate>Fri, 18 Sep 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>ヨシ灯り展・八幡堀プレコンサート開催のお知らせ</title>
-      <link>https://omihachiman-classicfes.jp/news/476.html</link>
-      <guid isPermaLink="true">https://omihachiman-classicfes.jp/news/476.html</guid>
       <pubDate>Fri, 18 Sep 2026 00:00:00 +0900</pubDate>
     </item>
   </channel>
