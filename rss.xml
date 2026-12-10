@@ -6,7 +6,31 @@
     <atom:link href="https://sudanie2.github.io/omihachiman-rss/rss.xml" rel="self" type="application/rss+xml"/>
     <description>近江八幡市に関する各種公式サイトの新着情報をまとめた非公式RSSです。</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 10 Dec 2026 03:01:11 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 10:26:52 +0000</lastBuildDate>
+    <item>
+      <title>桑實寺</title>
+      <link>https://www.omi8.com/spot/detail_1061.html</link>
+      <guid isPermaLink="true">https://www.omi8.com/spot/detail_1061.html</guid>
+      <pubDate>Thu, 10 Dec 2026 10:26:07 +0000</pubDate>
+    </item>
+    <item>
+      <title>あかこんバス乗務員を募集します！！</title>
+      <link>https://www.city.omihachiman.lg.jp/news/42810.html</link>
+      <guid isPermaLink="false">https://www.city.omihachiman.lg.jp/news/42810.html#20261210</guid>
+      <pubDate>Thu, 10 Dec 2026 15:29:14 +0900</pubDate>
+    </item>
+    <item>
+      <title>近江八幡で、福祉施設所属アーティストの作品をパッケージにした和菓子</title>
+      <link>https://omihachiman.keizai.biz/headline/224/</link>
+      <guid isPermaLink="true">https://omihachiman.keizai.biz/headline/224/</guid>
+      <pubDate>Thu, 10 Dec 2026 13:58:05 +0900</pubDate>
+    </item>
+    <item>
+      <title>2026年度 第100回記念 近江八幡市民文化祭</title>
+      <link>https://omi8man-ch.jp/2026121213-1092/</link>
+      <guid isPermaLink="true">https://omi8man-ch.jp/2026121213-1092/</guid>
+      <pubDate>Thu, 10 Dec 2026 03:57:17 +0000</pubDate>
+    </item>
     <item>
       <title>「カスタマーハラスメントに対する基本方針」を策定しました</title>
       <link>https://8cci.com/about/customer-harassment-policy/</link>
@@ -18,12 +42,6 @@
       <link>https://montekite.com/%e5%b9%b4%e6%9c%ab%e5%b9%b4%e5%a7%8b%e3%81%ae%e9%81%8b%e8%88%aa%e3%81%8a%e3%82%88%e3%81%b3%e5%86%ac%e5%ad%a3%e9%81%8b%e8%88%aa%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6/</link>
       <guid isPermaLink="true">https://montekite.com/%e5%b9%b4%e6%9c%ab%e5%b9%b4%e5%a7%8b%e3%81%ae%e9%81%8b%e8%88%aa%e3%81%8a%e3%82%88%e3%81%b3%e5%86%ac%e5%ad%a3%e9%81%8b%e8%88%aa%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6/</guid>
       <pubDate>Wed, 09 Dec 2026 05:43:17 +0000</pubDate>
-    </item>
-    <item>
-      <title>あかこんバス乗務員を募集します！！</title>
-      <link>https://www.city.omihachiman.lg.jp/news/42810.html</link>
-      <guid isPermaLink="false">https://www.city.omihachiman.lg.jp/news/42810.html#20261209</guid>
-      <pubDate>Wed, 09 Dec 2026 09:06:19 +0900</pubDate>
     </item>
     <item>
       <title>安土城跡で小学生向け探訪イベント　大手道や天主跡を歩いて歴史を学ぶ</title>
@@ -2389,24 +2407,6 @@
       <link>https://www.omi8.com/spot/detail_1162.html</link>
       <guid isPermaLink="true">https://www.omi8.com/spot/detail_1162.html</guid>
       <pubDate>Fri, 18 Sep 2026 06:00:23 +0000</pubDate>
-    </item>
-    <item>
-      <title>近江八幡地区交通安全フェアを開催します</title>
-      <link>https://www.city.omihachiman.lg.jp/event/26050.html</link>
-      <guid isPermaLink="true">https://www.city.omihachiman.lg.jp/event/26050.html</guid>
-      <pubDate>Fri, 18 Sep 2026 10:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>シルバーウィーク期間中のあかこんバスの運行について</title>
-      <link>https://www.city.omihachiman.lg.jp/news/42524.html</link>
-      <guid isPermaLink="true">https://www.city.omihachiman.lg.jp/news/42524.html</guid>
-      <pubDate>Fri, 18 Sep 2026 09:17:30 +0900</pubDate>
-    </item>
-    <item>
-      <title>令和8年度 第2回 障がい福祉施設整備検討部会の開催について</title>
-      <link>https://www.city.omihachiman.lg.jp/soshiki/shougai/gyousei/kyougikai/42450.html</link>
-      <guid isPermaLink="true">https://www.city.omihachiman.lg.jp/soshiki/shougai/gyousei/kyougikai/42450.html</guid>
-      <pubDate>Fri, 18 Sep 2026 00:00:00 +0900</pubDate>
     </item>
   </channel>
 </rss>
