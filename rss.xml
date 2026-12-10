@@ -6,7 +6,13 @@
     <atom:link href="https://sudanie2.github.io/omihachiman-rss/rss.xml" rel="self" type="application/rss+xml"/>
     <description>近江八幡市に関する各種公式サイトの新着情報をまとめた非公式RSSです。</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 10 Dec 2026 10:26:52 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 14:25:17 +0000</lastBuildDate>
+    <item>
+      <title>夢コンサート（昼の部・夜の部）</title>
+      <link>https://omi8man-ch.jp/20270217-1098/</link>
+      <guid isPermaLink="true">https://omi8man-ch.jp/20270217-1098/</guid>
+      <pubDate>Thu, 10 Dec 2026 11:34:34 +0000</pubDate>
+    </item>
     <item>
       <title>桑實寺</title>
       <link>https://www.omi8.com/spot/detail_1061.html</link>
@@ -30,6 +36,18 @@
       <link>https://omi8man-ch.jp/2026121213-1092/</link>
       <guid isPermaLink="true">https://omi8man-ch.jp/2026121213-1092/</guid>
       <pubDate>Thu, 10 Dec 2026 03:57:17 +0000</pubDate>
+    </item>
+    <item>
+      <title>年末年始の配送について</title>
+      <link>https://library.city.omihachiman.shiga.jp/news/?id=13</link>
+      <guid isPermaLink="true">https://library.city.omihachiman.shiga.jp/news/?id=13</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>年末年始の休館について</title>
+      <link>https://library.city.omihachiman.shiga.jp/news/?id=12</link>
+      <guid isPermaLink="true">https://library.city.omihachiman.shiga.jp/news/?id=12</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0900</pubDate>
     </item>
     <item>
       <title>「カスタマーハラスメントに対する基本方針」を策定しました</title>
@@ -2389,24 +2407,6 @@
       <link>https://www.city.omihachiman.lg.jp/soshiki/kyoiku_somu/osirase/42571.html</link>
       <guid isPermaLink="true">https://www.city.omihachiman.lg.jp/soshiki/kyoiku_somu/osirase/42571.html</guid>
       <pubDate>Sat, 19 Sep 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>ヨシ灯り展・八幡堀プレコンサート出演者</title>
-      <link>https://omihachiman-classicfes.jp/news/485.html</link>
-      <guid isPermaLink="true">https://omihachiman-classicfes.jp/news/485.html</guid>
-      <pubDate>Sat, 19 Sep 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>図書配送サービス休みのお知らせ</title>
-      <link>https://library.city.omihachiman.shiga.jp/index.php?action=pages_view_main&amp;active_action=bbs_view_main_post&amp;post_id=661&amp;block_id=74</link>
-      <guid isPermaLink="true">https://library.city.omihachiman.shiga.jp/index.php?action=pages_view_main&amp;active_action=bbs_view_main_post&amp;post_id=661&amp;block_id=74</guid>
-      <pubDate>Fri, 18 Sep 2026 09:50:40 +0000</pubDate>
-    </item>
-    <item>
-      <title>ヴォーリズ建築 秋の特別公開</title>
-      <link>https://www.omi8.com/spot/detail_1162.html</link>
-      <guid isPermaLink="true">https://www.omi8.com/spot/detail_1162.html</guid>
-      <pubDate>Fri, 18 Sep 2026 06:00:23 +0000</pubDate>
     </item>
   </channel>
 </rss>
