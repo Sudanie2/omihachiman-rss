@@ -6,7 +6,13 @@
     <atom:link href="https://sudanie2.github.io/omihachiman-rss/rss.xml" rel="self" type="application/rss+xml"/>
     <description>近江八幡市に関する各種公式サイトの新着情報をまとめた非公式RSSです。</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 09 Dec 2026 17:59:47 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 03:01:11 +0000</lastBuildDate>
+    <item>
+      <title>「カスタマーハラスメントに対する基本方針」を策定しました</title>
+      <link>https://8cci.com/about/customer-harassment-policy/</link>
+      <guid isPermaLink="true">https://8cci.com/about/customer-harassment-policy/</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
     <item>
       <title>年末年始の運航および冬季運航について</title>
       <link>https://montekite.com/%e5%b9%b4%e6%9c%ab%e5%b9%b4%e5%a7%8b%e3%81%ae%e9%81%8b%e8%88%aa%e3%81%8a%e3%82%88%e3%81%b3%e5%86%ac%e5%ad%a3%e9%81%8b%e8%88%aa%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6/</link>
@@ -2400,12 +2406,6 @@
       <title>令和8年度 第2回 障がい福祉施設整備検討部会の開催について</title>
       <link>https://www.city.omihachiman.lg.jp/soshiki/shougai/gyousei/kyougikai/42450.html</link>
       <guid isPermaLink="true">https://www.city.omihachiman.lg.jp/soshiki/shougai/gyousei/kyougikai/42450.html</guid>
-      <pubDate>Fri, 18 Sep 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>滋賀で一緒に保育しよ！保育のしごと相談会</title>
-      <link>https://shigaplusone.jp/information/202609_015/</link>
-      <guid isPermaLink="true">https://shigaplusone.jp/information/202609_015/</guid>
       <pubDate>Fri, 18 Sep 2026 00:00:00 +0900</pubDate>
     </item>
   </channel>
