@@ -6,7 +6,7 @@
     <atom:link href="https://sudanie2.github.io/omihachiman-rss/rss.xml" rel="self" type="application/rss+xml"/>
     <description>近江八幡市に関する各種公式サイトの新着情報をまとめた非公式RSSです。</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 10 Dec 2026 14:25:17 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 16:55:38 +0000</lastBuildDate>
     <item>
       <title>夢コンサート（昼の部・夜の部）</title>
       <link>https://omi8man-ch.jp/20270217-1098/</link>
@@ -36,6 +36,12 @@
       <link>https://omi8man-ch.jp/2026121213-1092/</link>
       <guid isPermaLink="true">https://omi8man-ch.jp/2026121213-1092/</guid>
       <pubDate>Thu, 10 Dec 2026 03:57:17 +0000</pubDate>
+    </item>
+    <item>
+      <title>令和8年度 第1回文化財保護審議会の開催について</title>
+      <link>https://www.city.omihachiman.lg.jp/kanko/rekishi/1/42879.html</link>
+      <guid isPermaLink="true">https://www.city.omihachiman.lg.jp/kanko/rekishi/1/42879.html</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0900</pubDate>
     </item>
     <item>
       <title>年末年始の配送について</title>
@@ -2401,12 +2407,6 @@
       <link>https://higashiomi-omihachiman.goguynet.jp/2026/09/20/yosiakari-11/</link>
       <guid isPermaLink="true">https://higashiomi-omihachiman.goguynet.jp/2026/09/20/yosiakari-11/</guid>
       <pubDate>Sat, 19 Sep 2026 21:39:33 +0000</pubDate>
-    </item>
-    <item>
-      <title>第3期教育振興基本計画策定に係るアンケート結果について</title>
-      <link>https://www.city.omihachiman.lg.jp/soshiki/kyoiku_somu/osirase/42571.html</link>
-      <guid isPermaLink="true">https://www.city.omihachiman.lg.jp/soshiki/kyoiku_somu/osirase/42571.html</guid>
-      <pubDate>Sat, 19 Sep 2026 00:00:00 +0900</pubDate>
     </item>
   </channel>
 </rss>
