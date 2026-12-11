@@ -6,7 +6,13 @@
     <atom:link href="https://sudanie2.github.io/omihachiman-rss/rss.xml" rel="self" type="application/rss+xml"/>
     <description>近江八幡市に関する各種公式サイトの新着情報をまとめた非公式RSSです。</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 11 Dec 2026 11:38:09 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 20:53:54 +0000</lastBuildDate>
+    <item>
+      <title>滋賀県近江八幡市が「共生センター」の指定管理者を取り消しへ　初の事態なぜ？今後は直営に</title>
+      <link>https://www.kyoto-np.co.jp/articles/-/1842971</link>
+      <guid isPermaLink="true">https://www.kyoto-np.co.jp/articles/-/1842971</guid>
+      <pubDate>Sat, 12 Dec 2026 05:10:00 +0900</pubDate>
+    </item>
     <item>
       <title>【速報】滋賀県近江八幡市の琵琶湖沿いで発見の白骨遺体、身元判明</title>
       <link>https://www.kyoto-np.co.jp/articles/-/1842951</link>
@@ -2401,12 +2407,6 @@
       <link>https://www.omihachiman-shiryoukan-kawara.jp/news/%e3%80%90%e3%81%8b%e3%82%8f%e3%82%89%e3%83%9f%e3%83%a5%e3%83%bc%e3%82%b8%e3%82%a2%e3%83%a0%e3%80%912026%e5%b9%b410%e6%9c%88%e4%bc%91%e9%a4%a8%e6%97%a5%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b/</link>
       <guid isPermaLink="true">https://www.omihachiman-shiryoukan-kawara.jp/news/%e3%80%90%e3%81%8b%e3%82%8f%e3%82%89%e3%83%9f%e3%83%a5%e3%83%bc%e3%82%b8%e3%82%a2%e3%83%a0%e3%80%912026%e5%b9%b410%e6%9c%88%e4%bc%91%e9%a4%a8%e6%97%a5%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b/</guid>
       <pubDate>Mon, 21 Sep 2026 07:07:41 +0000</pubDate>
-    </item>
-    <item>
-      <title>9月21日の運航について</title>
-      <link>https://montekite.com/9%e6%9c%8821%e6%97%a5%e3%81%ae%e9%81%8b%e8%88%aa%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6/</link>
-      <guid isPermaLink="true">https://montekite.com/9%e6%9c%8821%e6%97%a5%e3%81%ae%e9%81%8b%e8%88%aa%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6/</guid>
-      <pubDate>Mon, 21 Sep 2026 04:24:32 +0000</pubDate>
     </item>
   </channel>
 </rss>
