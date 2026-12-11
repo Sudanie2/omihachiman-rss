@@ -6,7 +6,13 @@
     <atom:link href="https://sudanie2.github.io/omihachiman-rss/rss.xml" rel="self" type="application/rss+xml"/>
     <description>近江八幡市に関する各種公式サイトの新着情報をまとめた非公式RSSです。</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 11 Dec 2026 01:33:09 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 05:54:10 +0000</lastBuildDate>
+    <item>
+      <title>はち経年間ランキング1位～3位は琵琶湖岸のレストランの期間限定メニュー</title>
+      <link>https://omihachiman.keizai.biz/headline/225/</link>
+      <guid isPermaLink="true">https://omihachiman.keizai.biz/headline/225/</guid>
+      <pubDate>Fri, 11 Dec 2026 13:48:54 +0900</pubDate>
+    </item>
     <item>
       <title>夢コンサート（昼の部・夜の部）</title>
       <link>https://omi8man-ch.jp/20270217-1098/</link>
@@ -108,6 +114,12 @@
       <link>https://www.youtube.com/watch?v=4zc2iexq0A0</link>
       <guid isPermaLink="true">https://www.youtube.com/watch?v=4zc2iexq0A0</guid>
       <pubDate>Tue, 08 Dec 2026 08:30:11 +0900</pubDate>
+    </item>
+    <item>
+      <title>令和8年度第1回近江八幡市伝統的建造物群保存地区保存審議会を開催しました</title>
+      <link>https://www.city.omihachiman.lg.jp/soshiki/kanko/4_1/4/42868.html</link>
+      <guid isPermaLink="true">https://www.city.omihachiman.lg.jp/soshiki/kanko/4_1/4/42868.html</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0900</pubDate>
     </item>
     <item>
       <title>介護保険の給付対象となる福祉用具及び住宅改修の取扱いについて</title>
@@ -2394,18 +2406,6 @@
       <title>近江八幡警察署の活動（9月21日）</title>
       <link>https://www.pref.shiga.lg.jp/police/sikumi/profile/303371/318537.html</link>
       <guid isPermaLink="false">https://www.pref.shiga.lg.jp/police/sikumi/profile/303371/318537.html#2026-09-21</guid>
-      <pubDate>Mon, 21 Sep 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>八幡堀プレコンサートを開催しました</title>
-      <link>https://omihachiman-classicfes.jp/news/500.html</link>
-      <guid isPermaLink="true">https://omihachiman-classicfes.jp/news/500.html</guid>
-      <pubDate>Mon, 21 Sep 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>ヨシ灯り展プレコンサートを開催しました</title>
-      <link>https://omihachiman-classicfes.jp/news/495.html</link>
-      <guid isPermaLink="true">https://omihachiman-classicfes.jp/news/495.html</guid>
       <pubDate>Mon, 21 Sep 2026 00:00:00 +0900</pubDate>
     </item>
   </channel>
