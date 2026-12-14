@@ -6,7 +6,13 @@
     <atom:link href="https://sudanie2.github.io/omihachiman-rss/rss.xml" rel="self" type="application/rss+xml"/>
     <description>近江八幡市に関する各種公式サイトの新着情報をまとめた非公式RSSです。</description>
     <language>ja</language>
-    <lastBuildDate>Sat, 12 Dec 2026 05:52:52 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 01:57:22 +0000</lastBuildDate>
+    <item>
+      <title>令和9年1月から都市整備部の執務場所が変わります</title>
+      <link>https://www.city.omihachiman.lg.jp/gyosei/new_cityhall/jouhoukoukai/42876.html</link>
+      <guid isPermaLink="true">https://www.city.omihachiman.lg.jp/gyosei/new_cityhall/jouhoukoukai/42876.html</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
     <item>
       <title>近江八幡駅前でクリスマスマーケット　中高生が商売を学ぶ出店企画も</title>
       <link>https://omihachiman.keizai.biz/headline/226/</link>
@@ -2401,12 +2407,6 @@
       <link>https://azuchi-museum.blogspot.com/2026/09/3-pr-httpswww.html</link>
       <guid isPermaLink="true">https://azuchi-museum.blogspot.com/2026/09/3-pr-httpswww.html</guid>
       <pubDate>Tue, 22 Sep 2026 15:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>9月22日の運航について</title>
-      <link>https://montekite.com/9%e6%9c%8822%e6%97%a5%e3%81%ae%e9%81%8b%e8%88%aa%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6/</link>
-      <guid isPermaLink="true">https://montekite.com/9%e6%9c%8822%e6%97%a5%e3%81%ae%e9%81%8b%e8%88%aa%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6/</guid>
-      <pubDate>Tue, 22 Sep 2026 04:18:51 +0000</pubDate>
     </item>
   </channel>
 </rss>
