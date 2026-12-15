@@ -6,7 +6,13 @@
     <atom:link href="https://sudanie2.github.io/omihachiman-rss/rss.xml" rel="self" type="application/rss+xml"/>
     <description>近江八幡市に関する各種公式サイトの新着情報をまとめた非公式RSSです。</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 15 Dec 2026 19:34:38 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 21:43:24 +0000</lastBuildDate>
+    <item>
+      <title>令和8年度近江八幡市健康はちまん21プラン推進委員会こころの健康づくり推進部会を開催します</title>
+      <link>https://www.city.omihachiman.lg.jp/soshiki/kenko/gyousei/34293.html</link>
+      <guid isPermaLink="true">https://www.city.omihachiman.lg.jp/soshiki/kenko/gyousei/34293.html</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
     <item>
       <title>事業レビューの実施状況をお知らせします</title>
       <link>https://www.city.omihachiman.lg.jp/soshiki/gyosei/1/42871.html</link>
@@ -2400,12 +2406,6 @@
       <title>市から発行する通知の様式が変わります</title>
       <link>https://www.city.omihachiman.lg.jp/soshiki/joho_seisaku/4/31875.html</link>
       <guid isPermaLink="true">https://www.city.omihachiman.lg.jp/soshiki/joho_seisaku/4/31875.html</guid>
-      <pubDate>Fri, 25 Sep 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>市の手続きシステムが新しくなります</title>
-      <link>https://www.city.omihachiman.lg.jp/soshiki/joho_seisaku/4/42291.html</link>
-      <guid isPermaLink="true">https://www.city.omihachiman.lg.jp/soshiki/joho_seisaku/4/42291.html</guid>
       <pubDate>Fri, 25 Sep 2026 00:00:00 +0900</pubDate>
     </item>
   </channel>
