@@ -6,7 +6,13 @@
     <atom:link href="https://sudanie2.github.io/omihachiman-rss/rss.xml" rel="self" type="application/rss+xml"/>
     <description>近江八幡市に関する各種公式サイトの新着情報をまとめた非公式RSSです。</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 15 Dec 2026 05:03:05 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 19:34:38 +0000</lastBuildDate>
+    <item>
+      <title>事業レビューの実施状況をお知らせします</title>
+      <link>https://www.city.omihachiman.lg.jp/soshiki/gyosei/1/42871.html</link>
+      <guid isPermaLink="true">https://www.city.omihachiman.lg.jp/soshiki/gyosei/1/42871.html</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
     <item>
       <title>令和9年1月1日から2月28日は「はたちの献血」キャンペーン実施期間です</title>
       <link>https://www.city.omihachiman.lg.jp/iryo/iryo/31885.html</link>
@@ -2401,12 +2407,6 @@
       <link>https://www.city.omihachiman.lg.jp/soshiki/joho_seisaku/4/42291.html</link>
       <guid isPermaLink="true">https://www.city.omihachiman.lg.jp/soshiki/joho_seisaku/4/42291.html</guid>
       <pubDate>Fri, 25 Sep 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>近江匠史講談、佐々木六角編（旭堂南風）</title>
-      <link>https://www.omi8.com/event/detail_1278.html</link>
-      <guid isPermaLink="true">https://www.omi8.com/event/detail_1278.html</guid>
-      <pubDate>Thu, 24 Sep 2026 06:13:30 +0000</pubDate>
     </item>
   </channel>
 </rss>
