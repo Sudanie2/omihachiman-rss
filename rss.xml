@@ -6,12 +6,18 @@
     <atom:link href="https://sudanie2.github.io/omihachiman-rss/rss.xml" rel="self" type="application/rss+xml"/>
     <description>近江八幡市に関する各種公式サイトの新着情報をまとめた非公式RSSです。</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 16 Dec 2026 06:00:02 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 13:33:54 +0000</lastBuildDate>
     <item>
       <title>【12月25日(金)】クリスマスコスプレでもらおう''無料券''！</title>
       <link>https://www.omi8man-kenkofureai.jp/news/detail.php?no=668</link>
       <guid isPermaLink="true">https://www.omi8man-kenkofureai.jp/news/detail.php?no=668</guid>
       <pubDate>Wed, 16 Dec 2026 14:59:43 +0900</pubDate>
+    </item>
+    <item>
+      <title>消費者教育出前講座 (R8.12.13_開催報告・19区ふれあいサロン)</title>
+      <link>https://www.city.omihachiman.lg.jp/soshiki/jinken/shohi/demaekoza/42891.html</link>
+      <guid isPermaLink="true">https://www.city.omihachiman.lg.jp/soshiki/jinken/shohi/demaekoza/42891.html</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0900</pubDate>
     </item>
     <item>
       <title>事業レビューの実施状況をお知らせします</title>
@@ -2400,12 +2406,6 @@
       <title>近江八幡八日市都市計画「都市計画区域の整備、開発及び保全の方針」および「区域区分」の変更に係る都市計画の案の縦覧について</title>
       <link>https://www.city.omihachiman.lg.jp/soshiki/toshi/news/42538.html</link>
       <guid isPermaLink="true">https://www.city.omihachiman.lg.jp/soshiki/toshi/news/42538.html</guid>
-      <pubDate>Fri, 25 Sep 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>市から発行する通知の字形(デザイン)が変わります</title>
-      <link>https://www.city.omihachiman.lg.jp/news/31120.html</link>
-      <guid isPermaLink="true">https://www.city.omihachiman.lg.jp/news/31120.html</guid>
       <pubDate>Fri, 25 Sep 2026 00:00:00 +0900</pubDate>
     </item>
   </channel>
