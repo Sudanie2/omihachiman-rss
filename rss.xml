@@ -6,12 +6,24 @@
     <atom:link href="https://sudanie2.github.io/omihachiman-rss/rss.xml" rel="self" type="application/rss+xml"/>
     <description>近江八幡市に関する各種公式サイトの新着情報をまとめた非公式RSSです。</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 17 Dec 2026 02:23:12 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 05:48:49 +0000</lastBuildDate>
+    <item>
+      <title>学校保健学術講演会</title>
+      <link>https://omi8man-ch.jp/20261224-1104/</link>
+      <guid isPermaLink="true">https://omi8man-ch.jp/20261224-1104/</guid>
+      <pubDate>Thu, 17 Dec 2026 04:45:26 +0000</pubDate>
+    </item>
     <item>
       <title>【近江八幡市】滋賀県内において初の出店となる「究極の生クリームクレープ専門店 CINQ MINUTES」のオープン日は、12月18日！</title>
       <link>https://higashiomi-omihachiman.goguynet.jp/2026/12/17/crepe-2/</link>
       <guid isPermaLink="true">https://higashiomi-omihachiman.goguynet.jp/2026/12/17/crepe-2/</guid>
       <pubDate>Wed, 16 Dec 2026 21:39:29 +0000</pubDate>
+    </item>
+    <item>
+      <title>令和8年度近江八幡市健康はちまん21プラン推進委員会 健やか親子部会の審議速報について</title>
+      <link>https://www.city.omihachiman.lg.jp/soshiki/kenko/gyousei/28162.html</link>
+      <guid isPermaLink="true">https://www.city.omihachiman.lg.jp/soshiki/kenko/gyousei/28162.html</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0900</pubDate>
     </item>
     <item>
       <title>【12月25日(金)】クリスマスコスプレでもらおう''無料券''！</title>
@@ -2394,18 +2406,6 @@
       <title>令和7年度ふるさと応援寄附金の使途等状況報告</title>
       <link>https://www.city.omihachiman.lg.jp/kurashi/zeikin/1/42607.html</link>
       <guid isPermaLink="true">https://www.city.omihachiman.lg.jp/kurashi/zeikin/1/42607.html</guid>
-      <pubDate>Fri, 25 Sep 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>市民共生センター11月に開催するイベントのご案内</title>
-      <link>https://www.city.omihachiman.lg.jp/soshiki/shougai/center/event/42544.html</link>
-      <guid isPermaLink="true">https://www.city.omihachiman.lg.jp/soshiki/shougai/center/event/42544.html</guid>
-      <pubDate>Fri, 25 Sep 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>令和8年度 近江八幡市要保護児童対策地域協議会代表者会議を開催します</title>
-      <link>https://www.city.omihachiman.lg.jp/soshiki/shien/gyousei/28738.html</link>
-      <guid isPermaLink="true">https://www.city.omihachiman.lg.jp/soshiki/shien/gyousei/28738.html</guid>
       <pubDate>Fri, 25 Sep 2026 00:00:00 +0900</pubDate>
     </item>
   </channel>
