@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>お問い合わせ｜近江八幡市.com（非公式）</title>
+<meta name="robots" content="noindex">
+<style>
+  :root { --fg:#222; --muted:#666; --line:#d9d9d9; --accent:#1f6f8b; --bg:#fafafa; }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Yu Gothic",Meiryo,sans-serif;
+         color:var(--fg); background:var(--bg); line-height:1.8; }
+  main { max-width:640px; margin:0 auto; padding:24px 16px 48px; }
+  h1 { font-size:1.4rem; margin:0 0 8px; }
+  .lead { color:var(--muted); font-size:.95rem; margin:0 0 24px; }
+  label { display:block; font-weight:600; margin:18px 0 6px; }
+  .req { color:#b00020; font-size:.85rem; margin-left:4px; }
+  input[type=text], input[type=email], textarea {
+    width:100%; padding:10px 12px; font-size:1rem; border:1px solid var(--line);
+    border-radius:6px; background:#fff; font-family:inherit; }
+  textarea { min-height:180px; resize:vertical; }
+  input:focus, textarea:focus { outline:2px solid var(--accent); outline-offset:1px; }
+  button { margin-top:24px; padding:12px 28px; font-size:1rem; font-weight:600; color:#fff;
+           background:var(--accent); border:0; border-radius:6px; cursor:pointer; }
+  button:disabled { opacity:.6; cursor:default; }
+  .note { font-size:.85rem; color:var(--muted); margin-top:28px; border-top:1px solid var(--line); padding-top:16px; }
+  .note p { margin:6px 0; }
+  #result { margin-top:18px; padding:12px 14px; border-radius:6px; display:none; }
+  #result.ok { display:block; background:#e8f5e9; border:1px solid #a5d6a7; }
+  #result.ng { display:block; background:#fdecea; border:1px solid #f5a5a0; }
+  .hp { position:absolute; left:-9999px; width:1px; height:1px; overflow:hidden; }
+  a { color:var(--accent); }
+</style>
+<script src="https://web3forms.com/client/script.js" async defer></script>
+</head>
+<body>
+<main>
+  <h1>お問い合わせ</h1>
+  <p class="lead">「近江八幡市.com」（個人が運営する非公式サイト）へのご意見・ご連絡は、こちらからお送りください。</p>
+
+  <form id="contact-form" action="https://api.web3forms.com/submit" method="POST">
+    <input type="hidden" name="access_key" value="3caff277-7d96-4d05-9178-e3c21fa59d5e">
+    <input type="hidden" name="subject" value="【近江八幡市.com】お問い合わせ">
+    <input type="hidden" name="from_name" value="近江八幡市.com お問い合わせフォーム">
+
+    <!-- 迷惑メール対策（人には見えない欄。ここに入力があれば送信されません） -->
+    <div class="hp" aria-hidden="true">
+      <label>この欄は空のままにしてください
+        <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off">
+      </label>
+    </div>
+
+    <label for="name">お名前（ニックネーム可）<span class="req">必須</span></label>
+    <input type="text" id="name" name="name" required maxlength="100" autocomplete="name">
+
+    <label for="email">返信先のメールアドレス<span class="req">必須</span></label>
+    <input type="email" id="email" name="email" required maxlength="200" autocomplete="email">
+
+    <label for="message">お問い合わせ内容<span class="req">必須</span></label>
+    <textarea id="message" name="message" required maxlength="3000"></textarea>
+
+    <div class="h-captcha" data-captcha="true" style="margin-top:18px"></div>
+
+    <button type="submit" id="submit-btn">送信する</button>
+    <div id="result" role="status" aria-live="polite"></div>
+  </form>
+
+  <div class="note">
+    <p>・このサイトは、近江八幡市の公式サイトではありません。市への手続き・申請・各種お問い合わせは、市の窓口へお願いします。</p>
+    <p>・お送りいただいた内容は、ご連絡への返信と、サイト運営の改善のためだけに使います。第三者へは提供しません。</p>
+    <p>・フォームの送信処理には、外部のサービス（Web3Forms）を利用しています。</p>
+    <p>・個人運営のため、返信までお時間をいただいたり、お返事できなかったりする場合があります。お急ぎの用件や緊急の連絡には使わないでください。</p>
+    <p><a href="./">← トップページへ戻る</a></p>
+  </div>
+</main>
+
+<script>
+(function () {
+  var form = document.getElementById('contact-form');
+  var btn = document.getElementById('submit-btn');
+  var result = document.getElementById('result');
+
+  function show(cls, text) {
+    result.className = cls;
+    result.textContent = text;
+  }
+
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    result.className = '';
+    btn.disabled = true;
+    btn.textContent = '送信中…';
+
+    var data = new FormData(form);
+    // 迷惑メール対策の欄にチェックが入っていたら、何もせず終了
+    if (data.get('botcheck')) { btn.disabled = false; btn.textContent = '送信する'; return; }
+
+    fetch(form.action, { method: 'POST', body: data, headers: { 'Accept': 'application/json' } })
+      .then(function (res) { return res.json().then(function (j) { return { ok: res.ok && j.success, json: j }; }); })
+      .then(function (r) {
+        if (r.ok) {
+          form.reset();
+          show('ok', '送信しました。お問い合わせありがとうございます。');
+        } else {
+          show('ng', '送信できませんでした。入力内容と「私はロボットではありません」の確認をご覧のうえ、もう一度お試しください。');
+        }
+      })
+      .catch(function () {
+        show('ng', '通信に失敗しました。時間をおいて、もう一度お試しください。');
+      })
+      .then(function () {
+        btn.disabled = false;
+        btn.textContent = '送信する';
+      });
+  });
+})();
+</script>
+</body>
+</html>
