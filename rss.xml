@@ -6,7 +6,7 @@
     <atom:link href="https://sudanie2.github.io/omihachiman-rss/rss.xml" rel="self" type="application/rss+xml"/>
     <description>近江八幡市に関する各種公式サイトの新着情報をまとめた非公式RSSです。</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 18 Dec 2026 08:16:29 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 10:36:54 +0000</lastBuildDate>
     <item>
       <title>左義長ダシ引継ぎ式　＃近江八幡 ＃左義長</title>
       <link>https://www.youtube.com/watch?v=Jh0flVnxpHQ</link>
@@ -24,6 +24,12 @@
       <link>https://www.kyoto-np.co.jp/articles/-/1846586</link>
       <guid isPermaLink="true">https://www.kyoto-np.co.jp/articles/-/1846586</guid>
       <pubDate>Fri, 18 Dec 2026 16:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>令和9年2月保育施設入所募集人数のお知らせ</title>
+      <link>https://www.city.omihachiman.lg.jp/bosyu/24423.html</link>
+      <guid isPermaLink="false">https://www.city.omihachiman.lg.jp/bosyu/24423.html#20261218</guid>
+      <pubDate>Fri, 18 Dec 2026 12:00:00 +0900</pubDate>
     </item>
     <item>
       <title>近江商人から学ぶエシカルカレッジを開催しました！</title>
@@ -732,12 +738,6 @@
       <link>https://www.city.omihachiman.lg.jp/event/42823.html</link>
       <guid isPermaLink="true">https://www.city.omihachiman.lg.jp/event/42823.html</guid>
       <pubDate>Fri, 20 Nov 2026 18:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>令和9年1月保育施設入所募集人数のお知らせ</title>
-      <link>https://www.city.omihachiman.lg.jp/bosyu/24423.html</link>
-      <guid isPermaLink="false">https://www.city.omihachiman.lg.jp/bosyu/24423.html#20261120</guid>
-      <pubDate>Fri, 20 Nov 2026 12:00:00 +0900</pubDate>
     </item>
     <item>
       <title>まるで鳥？南国生まれの花「ストレリチア」。実は滋賀県が沖縄に次ぐ全国第２位の産地って知ってましたか？</title>
