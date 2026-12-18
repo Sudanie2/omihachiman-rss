@@ -6,7 +6,31 @@
     <atom:link href="https://sudanie2.github.io/omihachiman-rss/rss.xml" rel="self" type="application/rss+xml"/>
     <description>近江八幡市に関する各種公式サイトの新着情報をまとめた非公式RSSです。</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 17 Dec 2026 16:36:15 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 01:32:18 +0000</lastBuildDate>
+    <item>
+      <title>近江商人から学ぶエシカルカレッジを開催しました！</title>
+      <link>https://www.city.omihachiman.lg.jp/event/42843.html</link>
+      <guid isPermaLink="true">https://www.city.omihachiman.lg.jp/event/42843.html</guid>
+      <pubDate>Fri, 18 Dec 2026 10:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>ホームページの問い合わせフォームなど一部機能を停止しています</title>
+      <link>https://www.city.omihachiman.lg.jp/juyo_info/42649.html</link>
+      <guid isPermaLink="false">https://www.city.omihachiman.lg.jp/juyo_info/42649.html#20261218</guid>
+      <pubDate>Fri, 18 Dec 2026 08:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>【近江八幡市】観覧無料の混声合唱団サンデーエコ「クリスマスコンサート」が、12月20日に開催。またこの日は南口広場でChristmas Marketも開催されます</title>
+      <link>https://higashiomi-omihachiman.goguynet.jp/2026/12/18/post-42255/</link>
+      <guid isPermaLink="true">https://higashiomi-omihachiman.goguynet.jp/2026/12/18/post-42255/</guid>
+      <pubDate>Thu, 17 Dec 2026 21:39:47 +0000</pubDate>
+    </item>
+    <item>
+      <title>滋賀県近江八幡市の安土城で「信長の権力を可視化する象徴」家臣が献上した石の価値とは</title>
+      <link>https://www.kyoto-np.co.jp/articles/-/1846119</link>
+      <guid isPermaLink="true">https://www.kyoto-np.co.jp/articles/-/1846119</guid>
+      <pubDate>Fri, 18 Dec 2026 06:00:00 +0900</pubDate>
+    </item>
     <item>
       <title>近江八幡市広告入りおくやみハンドブック製作事業に関する募集について</title>
       <link>https://www.city.omihachiman.lg.jp/bosyu/42898.html</link>
@@ -702,12 +726,6 @@
       <link>https://www.city.omihachiman.lg.jp/news/42624.html</link>
       <guid isPermaLink="true">https://www.city.omihachiman.lg.jp/news/42624.html</guid>
       <pubDate>Fri, 20 Nov 2026 09:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>ホームページの問い合わせフォームなど一部機能を停止しています</title>
-      <link>https://www.city.omihachiman.lg.jp/juyo_info/42649.html</link>
-      <guid isPermaLink="false">https://www.city.omihachiman.lg.jp/juyo_info/42649.html#20261120</guid>
-      <pubDate>Fri, 20 Nov 2026 08:30:35 +0900</pubDate>
     </item>
     <item>
       <title>消費者教育出前講座 (R8.11.18_開催報告・中之庄町ふれあいサロン)</title>
@@ -2389,24 +2407,6 @@
       <link>https://www.omi8.com/news/detail_59.html</link>
       <guid isPermaLink="true">https://www.omi8.com/news/detail_59.html</guid>
       <pubDate>Mon, 28 Sep 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>【近江八幡市】17時から21時まで八幡堀で竹やぐらライトアップ中。今年の八幡堀まつりは10月10日に開催予定です</title>
-      <link>https://higashiomi-omihachiman.goguynet.jp/2026/09/27/hachimanbori-8/</link>
-      <guid isPermaLink="true">https://higashiomi-omihachiman.goguynet.jp/2026/09/27/hachimanbori-8/</guid>
-      <pubDate>Sat, 26 Sep 2026 21:39:27 +0000</pubDate>
-    </item>
-    <item>
-      <title>【近江八幡市】今年で41回目！　10月12日にあづちマリエートで「きぬがさまつり」が開催される予定です</title>
-      <link>https://higashiomi-omihachiman.goguynet.jp/2026/09/26/marieto/</link>
-      <guid isPermaLink="true">https://higashiomi-omihachiman.goguynet.jp/2026/09/26/marieto/</guid>
-      <pubDate>Fri, 25 Sep 2026 21:39:33 +0000</pubDate>
-    </item>
-    <item>
-      <title>【お知らせ】子どもスイミング無料体験教室開催！</title>
-      <link>https://www.omi8man-kenkofureai.jp/news/detail.php?no=651</link>
-      <guid isPermaLink="true">https://www.omi8man-kenkofureai.jp/news/detail.php?no=651</guid>
-      <pubDate>Fri, 25 Sep 2026 19:19:54 +0900</pubDate>
     </item>
   </channel>
 </rss>
