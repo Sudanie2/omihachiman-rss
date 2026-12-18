@@ -6,7 +6,7 @@
     <atom:link href="https://sudanie2.github.io/omihachiman-rss/rss.xml" rel="self" type="application/rss+xml"/>
     <description>近江八幡市に関する各種公式サイトの新着情報をまとめた非公式RSSです。</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 18 Dec 2026 01:32:18 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 05:15:38 +0000</lastBuildDate>
     <item>
       <title>近江商人から学ぶエシカルカレッジを開催しました！</title>
       <link>https://www.city.omihachiman.lg.jp/event/42843.html</link>
@@ -66,6 +66,12 @@
       <link>https://www.omi8man-kenkofureai.jp/news/detail.php?no=668</link>
       <guid isPermaLink="true">https://www.omi8man-kenkofureai.jp/news/detail.php?no=668</guid>
       <pubDate>Wed, 16 Dec 2026 14:59:43 +0900</pubDate>
+    </item>
+    <item>
+      <title>近江八幡市地域おこし協力隊の紹介</title>
+      <link>https://www.city.omihachiman.lg.jp/soshiki/kikaku/chiki-okoshi/42833.html</link>
+      <guid isPermaLink="true">https://www.city.omihachiman.lg.jp/soshiki/kikaku/chiki-okoshi/42833.html</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0900</pubDate>
     </item>
     <item>
       <title>消費者教育出前講座 (R8.12.13_開催報告・19区ふれあいサロン)</title>
@@ -2400,12 +2406,6 @@
       <title>「秋の八幡山ロープウェー ～紅葉路と竹灯り～」を開催します！</title>
       <link>https://www.ohmitetudo.co.jp/file.jsp?id=20752</link>
       <guid isPermaLink="true">https://www.ohmitetudo.co.jp/file.jsp?id=20752</guid>
-      <pubDate>Mon, 28 Sep 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>八幡堀まつりの竹やぐらライトアップ期間について｜お知らせ</title>
-      <link>https://www.omi8.com/news/detail_59.html</link>
-      <guid isPermaLink="true">https://www.omi8.com/news/detail_59.html</guid>
       <pubDate>Mon, 28 Sep 2026 00:00:00 +0900</pubDate>
     </item>
   </channel>
