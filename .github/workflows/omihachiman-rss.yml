@@ -125,26 +125,30 @@ jobs:
           exit 0
 
       # 収集スクリプトは1つが失敗しても他を止めないため、失敗はここでまとめて確認する。
-      # 失敗があれば実行を「失敗」にして、GitHubのメール通知で気づけるようにする。
-      - name: Report collection failures
+      # 1回だけの失敗(相手サイトの一時的な不調など)では通知しない。
+      # 同じスクリプトが3回続けて失敗したときだけ、実行を「失敗」にして、メールで通知する。
+      # 連続回数は failure_streaks.json に保存する(次の手順でコミットする)。
+      - name: Check collection failures
+        id: check
         if: always()
         run: |
-          if [ -s warnings.log ]; then
-            {
-              echo "### 警告(失敗しても実行は成功扱いにしているスクリプト)"
-              echo '```'
-              cat warnings.log
-              echo '```'
-            } >> "$GITHUB_STEP_SUMMARY"
+          python scripts/check_failures.py
+      - name: Save failure counts
+        if: always()
+        run: |
+          git add -f failure_streaks.json || true
+          if git diff --quiet --cached; then
+            echo "失敗の連続回数に変更はありません。"
+            exit 0
           fi
-          if [ -s failures.log ]; then
-            {
-              echo "### 収集に失敗したスクリプト"
-              echo '```'
-              cat failures.log
-              echo '```'
-            } >> "$GITHUB_STEP_SUMMARY"
-            echo "::error::収集に失敗したスクリプトがあります。上の注釈と要約を確認してください。"
-            exit 1
-          fi
-          echo "収集の失敗はありませんでした。"
+          git config --global user.name "github-actions"
+          git config --global user.email "github-actions@github.com"
+          git commit -m "Update failure counts" || exit 0
+          # 保存に失敗しても、実行全体は失敗にしない(次回の実行でやり直される)
+          git pull --rebase origin main || git rebase --abort || true
+          git push origin HEAD:main || echo "失敗回数の保存に失敗しました。次回の実行でやり直されます。"
+      - name: Notify if a script keeps failing
+        if: steps.check.outputs.notify == 'true'
+        run: |
+          echo "::error::同じスクリプトが続けて失敗しています。実行結果の要約を確認してください。"
+          exit 1
