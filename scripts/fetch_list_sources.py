@@ -17,6 +17,8 @@ RSS配信がなく、「日付 + タイトルリンク」が並ぶ一覧ペー�
   - webアミンチュ(びわ湖放送) : タグ「近江八幡市」の記事一覧(1ページ目)
   - 近江八幡市立図書館(2026年10月のサイト刷新後) : トップページの
       重要なお知らせ / お知らせ / イベント / コーナー展示(おはなし会は対象外)
+  - はちまん・あづちふるさとアカデミー(ふるさと検定) : トップページの、日付で始まる見出し
+      (例: 「2026年11月29日(日)…試験合格者発表」)と、画像だけのお知らせ(下記)
 
 注意: サイトによっては「日付」と「タイトル」が別々のリンクになっており、
 どちらも同じ記事を指す。日付だけのリンクはタイトルとして採用しない。
@@ -24,6 +26,7 @@ RSS配信がなく、「日付 + タイトルリンク」が並ぶ一覧ペー�
 1つのサイトで取得に失敗しても、他のサイトの処理は続行する。
 """
 
+import hashlib
 import re
 import sys
 from datetime import datetime
@@ -240,11 +243,89 @@ def process_era_notice_page(source, known, seen):
     return new_items, known_updates
 
 
+def process_dated_heading_page(source, known, seen):
+    """
+    1枚のページ(トップページ)に、日付で始まる見出しが並ぶサイト用。
+    記事ごとのページは無いので、リンクはページ自体にし、重複しないよう末尾に
+    「#日付-見出しの識別子」を付ける。
+
+    - 見出し(heading_selector、既定はh4)の文字が「2026年11月29日…」のように
+      日付で始まるものを記事とみなし、見出しの文字を題名にする。
+      日付の無い見出し(「Xで情報発信を始めました」等)は記事ではないので除く。
+      HTMLのコメントで隠されている古い見出しは、ページに表示されないため対象外。
+    - 画像だけで、文字として取れないお知らせは、image_notices に
+      (画像のsrc・題名・日付)を1件ずつ書いておく。ページにその画像がある間だけ、
+      記事として載せる。(画像の中身は自動では読めないため、書き足しが必要)
+    """
+    rp = get_robot_parser(source["base"])
+    if not rp.can_fetch(USER_AGENT, source["url"]):
+        print(f"[{source['name']}] robots.txtでブロックされているため中止します。")
+        return [], {}
+
+    soup = BeautifulSoup(decode_response(fetch_bytes(source["url"])), "html.parser")
+    ts = now_iso()
+    new_items = []
+    known_updates = {}
+    matched = 0
+    min_dt = None
+    if source.get("min_date"):
+        y, mo, d = (int(x) for x in source["min_date"].split("-"))
+        min_dt = datetime(y, mo, d, tzinfo=JST)
+
+    def add(title, url, pub_dt):
+        if min_dt and pub_dt < min_dt:
+            return
+        if url in known or url in seen:
+            return
+        seen.add(url)
+        known_updates[url] = {"title": title, "first_seen": ts}
+        new_items.append(
+            {
+                "title": title,
+                "link": url,
+                "source": source["name"],
+                "description": "",
+                "pubDate": pub_dt.strftime("%a, %d %b %Y %H:%M:%S %z"),
+            }
+        )
+
+    # 日付で始まる見出し
+    for h in soup.select(source.get("heading_selector", "h4")):
+        title = re.sub(r"[\s\u3000]+", " ", h.get_text(" ", strip=True)).strip()
+        m = re.match(DATE_PATTERN.pattern, title)
+        if not title or not m:
+            continue
+        try:
+            pub_dt = datetime(int(m.group(1)), int(m.group(2)), int(m.group(3)), tzinfo=JST)
+        except ValueError:
+            continue
+        matched += 1
+        ident = hashlib.md5(title.encode("utf-8")).hexdigest()[:8]
+        add(title, f"{source['url']}#{pub_dt.strftime('%Y%m%d')}-{ident}", pub_dt)
+
+    # 画像だけのお知らせ(題名と日付は、設定に書いたものを使う)
+    for notice in source.get("image_notices", []):
+        img = soup.find("img", src=lambda v, n=notice: bool(v) and v.endswith(n["src"]))
+        if img is None:
+            continue
+        matched += 1
+        y, mo, d = (int(x) for x in notice["date"].split("-"))
+        pub_dt = datetime(y, mo, d, tzinfo=JST)
+        name = notice["src"].rsplit("/", 1)[-1].rsplit(".", 1)[0]
+        add(notice["title"], f"{source['url']}#{pub_dt.strftime('%Y%m%d')}-{name}", pub_dt)
+
+    if matched == 0:
+        print(f"[{source['name']}] 対象の記事が見つかりません。ページ構造が変わった可能性があります。")
+    return new_items, known_updates
+
+
 def process_source(source, known, seen, session):
     if source.get("kind") == "era_date_notice":
         return process_era_notice_page(source, known, seen)
     if source.get("kind") == "issue_pdf":
         return process_issue_page(source, known, seen)
+    if source.get("kind") == "dated_heading":
+        return process_dated_heading_page(source, known, seen)
     rp = get_robot_parser(source["base"])
     if not rp.can_fetch(USER_AGENT, source["url"]):
         print(f"[{source['name']}] robots.txtでブロックされているため中止します。")
