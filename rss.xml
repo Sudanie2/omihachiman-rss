@@ -6,7 +6,7 @@
     <atom:link href="https://sudanie2.github.io/omihachiman-rss/rss.xml" rel="self" type="application/rss+xml"/>
     <description>近江八幡市に関する各種公式サイトの新着情報をまとめた非公式RSSです。</description>
     <language>ja</language>
-    <lastBuildDate>Sat, 19 Dec 2026 05:05:46 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 10:11:53 +0000</lastBuildDate>
     <item>
       <title>【お知らせ】スタジオレッスンの日程変更</title>
       <link>https://www.omi8man-kenkofureai.jp/news/detail.php?no=669</link>
@@ -350,6 +350,12 @@
       <pubDate>Mon, 07 Dec 2026 11:00:00 +0900</pubDate>
     </item>
     <item>
+      <title>出題内容の不備について、お詫びとお知らせ</title>
+      <link>https://hachiman-azuchi.com/#20261207-owabi2026</link>
+      <guid isPermaLink="true">https://hachiman-azuchi.com/#20261207-owabi2026</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
       <title>令和8年度第2回近江八幡市水道事業運営委員会の開催について</title>
       <link>https://www.city.omihachiman.lg.jp/gyosei/shingikai/4408.html</link>
       <guid isPermaLink="true">https://www.city.omihachiman.lg.jp/gyosei/shingikai/4408.html</guid>
@@ -576,6 +582,18 @@
       <link>https://www.omi8man-kenkofureai.jp/news/detail.php?no=667</link>
       <guid isPermaLink="true">https://www.omi8man-kenkofureai.jp/news/detail.php?no=667</guid>
       <pubDate>Sun, 29 Nov 2026 16:18:20 +0900</pubDate>
+    </item>
+    <item>
+      <title>2026年11月29日（日）「初級」「中級」「上級」試験合格者発表</title>
+      <link>https://hachiman-azuchi.com/#20261129-60f3a8e9</link>
+      <guid isPermaLink="true">https://hachiman-azuchi.com/#20261129-60f3a8e9</guid>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>2026年11月29日（日）安土信長検定 試験合格者発表</title>
+      <link>https://hachiman-azuchi.com/#20261129-629e6ca8</link>
+      <guid isPermaLink="true">https://hachiman-azuchi.com/#20261129-629e6ca8</guid>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 +0900</pubDate>
     </item>
     <item>
       <title>【報告】近江八幡市災害ボランティアセンター 本部・サテライト設置運営訓練を実施しました。</title>
@@ -2388,24 +2406,6 @@
       <link>https://www.city.omihachiman.lg.jp/soshiki/toshi/news/42355.html</link>
       <guid isPermaLink="true">https://www.city.omihachiman.lg.jp/soshiki/toshi/news/42355.html</guid>
       <pubDate>Wed, 30 Sep 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>近江八幡市中期財政計画【令和8年度見直し版】</title>
-      <link>https://www.city.omihachiman.lg.jp/soshiki/zaisei/1/1/tyuukizaiseikeikaku/latest_plan_1/42537.html</link>
-      <guid isPermaLink="true">https://www.city.omihachiman.lg.jp/soshiki/zaisei/1/1/tyuukizaiseikeikaku/latest_plan_1/42537.html</guid>
-      <pubDate>Wed, 30 Sep 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>【メディア出演】KBS京都ラジオ「笑福亭晃瓶のほっかほかラジオ」に出演しました！</title>
-      <link>https://since.or.jp/news/11009/</link>
-      <guid isPermaLink="true">https://since.or.jp/news/11009/</guid>
-      <pubDate>Tue, 29 Sep 2026 07:45:32 +0000</pubDate>
-    </item>
-    <item>
-      <title>【活動報告】夏の全国大会2026 in 滋賀で、子どもプログラムを企画・運営しました！</title>
-      <link>https://since.or.jp/news/11005/</link>
-      <guid isPermaLink="true">https://since.or.jp/news/11005/</guid>
-      <pubDate>Tue, 29 Sep 2026 07:42:05 +0000</pubDate>
     </item>
   </channel>
 </rss>
