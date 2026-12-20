@@ -138,6 +138,14 @@
     return scored.slice(0, 3).map((s) => s.tag);
   }
 
+  function formatTime(date) {
+    // 時刻つきの記事だけ時刻を出す。日付だけの記事(0:00)は空欄にする
+    const t = date.toLocaleTimeString('ja-JP', {
+      timeZone: 'Asia/Tokyo', hour: 'numeric', minute: '2-digit'
+    });
+    return t === '0:00' ? '' : t;
+  }
+
   function formatDay(date) {
     return date.toLocaleDateString('ja-JP', {
       timeZone: 'Asia/Tokyo', year: 'numeric', month: 'long', day: 'numeric', weekday: 'short'
@@ -186,10 +194,11 @@
 
     let html = '';
     for (const [day, items] of groups) {
-      html += `<section class="day-group"><h2 class="day-label">${day}</h2><ul class="items">`;
+      html += `<section class="day-group"><h3 class="day-label">${day}</h3><ul class="items">`;
       for (const it of items) {
         html += `
           <li class="item cat-${it.tags[0] ? it.tags[0].key : 'other'}">
+            <span class="time">${formatTime(it.date)}</span>
             <span class="bar" aria-hidden="true"></span>
             <div>
               <span class="tag">${it.tags.map((t) => escapeHtml(t.label)).join(' / ') || 'その他'}</span>
@@ -217,7 +226,8 @@
         btn.addEventListener('click', () => {
           currentPage = Number(btn.dataset.page);
           render();
-          content.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          const reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+          content.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' });
         });
       });
     }
