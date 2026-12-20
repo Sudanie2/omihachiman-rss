@@ -78,6 +78,46 @@
     'www.zd.ztv.ne.jp', 'azuchi-shiga.com', 'www.omi8man-kenkofureai.jp',
   ]);
 
+  // 「注目の記事」は、市民の関心が高そうな記事を点数で選ぶ。
+  // 点数は見込みで、実際に読まれた数ではない。
+  //   ・7日以内の記事だけ。新しいほど高い(1日古くなるごとに -1)
+  //   ・イベント、生活に直結する話題、地域の話題になりそうな言葉があると加点
+  //   ・会議録・入札など手続き的な記事は減点
+  //   ・出典が重ならないように2件
+  const FEATURED_COUNT = 2;
+  const FEATURED_DAYS = 7;
+  // 出典ごとの加点(書いていない出典は0点)
+  const FEATURED_SOURCE_POINTS = {
+    '京都新聞デジタル': 3, '近江八幡経済新聞': 3, '号外NET': 3, '近江八幡市観光サイト': 2,
+    '広報おうみはちまん': 1, 'ラコリーナ近江八幡': 2, '食べログ(新規オープン)': 2,
+    '近江八幡市公式YouTubeチャンネル': -1, '近江八幡市議会 インターネット中継': -4,
+  };
+  // 市民の関心が高そうな言葉(1語ごとに +2、最大 +6)
+  const FEATURED_HOT_WORDS = [
+    '開催', '無料', '祭', 'まつり', 'フェス', 'イベント', 'オープン', '開業', '新庁舎', '完成',
+    '花火', 'クリスマス', 'マルシェ', 'グルメ', '限定', '初', '体験', 'コンサート',
+    '左義長', '八幡堀', '安土城', '信長', 'ラコリーナ', '水郷', '沖島',
+    '給付', '値上げ', '無償', '補助', '運休', '通行止め', '休館', '閉館', '停止', '中止',
+    '詐欺', '注意', '警報', '熊', 'クマ', '火災', '事故', '選挙',
+  ];
+  // 手続き的で関心が低そうな言葉(1語ごとに -3)
+  const FEATURED_COLD_WORDS = [
+    '会議録', '議事録', '入札', '落札', '審議会', '委員会', '指定管理', '交際費', '要綱',
+    '公募型', 'プロポーザル', '契約', '様式', '統計', '職員採用', '会計年度',
+    '開催報告', '実施報告', '出前講座',
+  ];
+
+  function featuredScore(it, now) {
+    const ageDays = (now - it.date.getTime()) / (24 * 60 * 60 * 1000);
+    let score = 10 - ageDays;
+    score += FEATURED_SOURCE_POINTS[it.source] || 0;
+    if (it.tags.some((t) => t.key === 'event')) score += 2;
+    const hot = FEATURED_HOT_WORDS.filter((w) => it.title.includes(w)).length;
+    score += Math.min(hot, 3) * 2;
+    score -= FEATURED_COLD_WORDS.filter((w) => it.title.includes(w)).length * 3;
+    return score;
+  }
+
   let deptNames = {};  // 部署slug -> 課名
 
   function sourceLabelOf(source, dept) {
@@ -146,6 +186,52 @@
     return t === '0:00' ? '' : t;
   }
 
+  function formatShortDate(date) {
+    // 例: 12月19日 5:43(時刻のない記事は日付だけ)
+    const d = date.toLocaleDateString('ja-JP', { timeZone: 'Asia/Tokyo', month: 'long', day: 'numeric' });
+    const t = formatTime(date);
+    return t ? `${d} ${t}` : d;
+  }
+
+  function pickFeatured() {
+    const now = Date.now();
+    const limit = now - FEATURED_DAYS * 24 * 60 * 60 * 1000;
+    const candidates = allItems
+      .filter((it) => it.date.getTime() >= limit && it.date.getTime() <= now + 60 * 60 * 1000)
+      .map((it) => ({ it, score: featuredScore(it, now) }))
+      .filter((c) => c.score > 0)
+      .sort((a, b) => b.score - a.score || b.it.date - a.it.date);
+    const picked = [];
+    const usedSources = new Set();
+    for (const { it } of candidates) {
+      if (picked.length >= FEATURED_COUNT) break;
+      if (usedSources.has(it.source)) continue;
+      usedSources.add(it.source);
+      picked.push(it);
+    }
+    return picked;
+  }
+
+  function renderFeatured() {
+    const section = document.getElementById('featured');
+    const list = document.getElementById('featured-list');
+    if (!section || !list) return;
+    // 絞り込み・検索・2ページ目以降のときは、一覧を見やすくするため隠す
+    const picked = (activeFilter === 'all' && !searchQuery && currentPage === 1) ? pickFeatured() : [];
+    if (picked.length === 0) {
+      section.hidden = true;
+      list.innerHTML = '';
+      return;
+    }
+    list.innerHTML = picked.map((it, i) => `
+      <a class="feat feat-${i + 1}" href="${it.link}" target="_blank" rel="noopener">
+        <span class="feat-meta">${escapeHtml(it.tags[0] ? it.tags[0].label : 'ニュース')} ・ ${escapeHtml(it.sourceLabel)}</span>
+        <span class="feat-title">${escapeHtml(it.title)}</span>
+        <span class="feat-date">${formatShortDate(it.date)}</span>
+      </a>`).join('');
+    section.hidden = false;
+  }
+
   function formatDay(date) {
     return date.toLocaleDateString('ja-JP', {
       timeZone: 'Asia/Tokyo', year: 'numeric', month: 'long', day: 'numeric', weekday: 'short'
@@ -172,6 +258,7 @@
       );
     }
 
+    renderFeatured();
     document.getElementById('item-count').textContent = `${filtered.length}件表示中`;
 
     if (filtered.length === 0) {
@@ -294,6 +381,7 @@
         return {
           title: it.title,
           link: it.link,
+          source,
           date: new Date(it.pubDate),
           summary: (it.description || '').trim(),
           tags,
