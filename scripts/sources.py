@@ -261,6 +261,27 @@ LIST_SOURCES = [
         "url": "http://www.biwako-okishima.com/right.html",
         "min_date": "2026-09-01",
     },
+    # はちまん・あづちふるさとアカデミー(ふるさと検定)。トップページに、
+    # 「2026年11月29日(日)…試験合格者発表」のような日付付きの見出しが並ぶ。
+    # 見出しの文字を題名にする。robots.txt は無い(404)。要約は保存しない。
+    # 画像だけで文字にならないお知らせは image_notices に書く
+    # (src=画像のファイル、title=画像に書かれた題名、date=画像に書かれた日付)。
+    # 新しい画像のお知らせが出たら、ここに1件ずつ書き足す。
+    {
+        "name": "はちまん・あづちふるさとアカデミー",
+        "kind": "dated_heading",
+        "base": "https://hachiman-azuchi.com",
+        "url": "https://hachiman-azuchi.com/",
+        "heading_selector": "h4",
+        "image_notices": [
+            {
+                "src": "img/owabi2026.jpg",
+                "title": "出題内容の不備について、お詫びとお知らせ",
+                "date": "2026-12-07",
+            },
+        ],
+        "min_date": "2026-09-01",
+    },
     # 広報おうみはちまん(市公式サイトの年度ページ)。号ごとに見出しとPDFが並ぶ。
     # マイ広報紙(mykoho.jp)はロボットからのアクセスだと一覧が表示されず、
     # 取得できないことがあるため、市の年度ページから号の追加を検知する。
