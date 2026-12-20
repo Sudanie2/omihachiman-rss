@@ -66,7 +66,7 @@
   .hero{padding:56px 0 0}
   .headline{margin:0;font-size:clamp(34px,6vw,60px);line-height:1.08;
     letter-spacing:-.025em;font-weight:800}
-  .lead{margin:18px 0 0;max-width:34em;font-size:18px;line-height:1.7;color:var(--ink-soft)}
+  .lead{margin:18px 0 0;max-width:none;text-wrap:pretty;font-size:18px;line-height:1.7;color:var(--ink-soft)}
 
   /* --- 検索欄 --- */
   .search-row{margin-top:32px;display:flex;align-items:center;gap:12px;
@@ -86,6 +86,26 @@
   .filters button:active{transform:scale(.96)}
   .filters button[aria-pressed="true"]{background:var(--accent);color:#fff}
   .filters button:focus-visible,.page-btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+
+  /* --- 注目の記事(地域ニュースから自動で2件) --- */
+  .featured{margin:48px 0 0}
+  .featured[hidden]{display:none}
+  .featured .section-title{margin-bottom:16px}
+  .featured-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+  .feat{display:flex;flex-direction:column;gap:10px;padding:26px;border-radius:22px;min-height:210px;
+    text-decoration:none;color:var(--ink);background:#e6f3f7;
+    box-shadow:0 1px 2px rgba(0,0,0,.04),0 8px 24px rgba(11,110,143,.08);
+    transition:transform 120ms ease-out,box-shadow 160ms ease-out}
+  .feat:hover{color:var(--ink);box-shadow:0 1px 2px rgba(0,0,0,.05),0 12px 30px rgba(11,110,143,.14)}
+  .feat:active{transform:scale(.985)}
+  .feat:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+  .feat-2{background:#fdf0e3;box-shadow:0 1px 2px rgba(0,0,0,.04),0 8px 24px rgba(160,90,20,.08)}
+  .feat-2:hover{box-shadow:0 1px 2px rgba(0,0,0,.05),0 12px 30px rgba(160,90,20,.14)}
+  .feat-meta{font-size:13px;font-weight:700;color:#08516a}
+  .feat-2 .feat-meta{color:#8a4a0e}
+  .feat-title{font-size:22px;line-height:1.45;font-weight:800;letter-spacing:-.01em}
+  .feat-date{margin-top:auto;font-size:13px;color:#4c5a60}
+  .feat-2 .feat-date{color:#6b5a48}
 
   /* --- 一覧 --- */
   .list-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;margin:48px 0 0}
@@ -164,6 +184,9 @@
     .item{gap:10px;padding:14px 8px}
     .item .time{width:40px;font-size:12.5px}
     .title{font-size:16px}
+    .featured-grid{grid-template-columns:minmax(0,1fr)}
+    .feat{min-height:0;padding:22px}
+    .feat-title{font-size:19px}
     #search-box{font-size:16px}
     .url{flex:0 0 100%;margin-top:2px}
     .url::before{content:none}
@@ -171,8 +194,8 @@
 
   /* 動きを減らす設定の人には、縮む動きを使わない */
   @media (prefers-reduced-motion:reduce){
-    .item,.filters button,.page-btn{transition:background-color 120ms}
-    .item:has(.title:active),.filters button:active,.page-btn:active{transform:none}
+    .item,.filters button,.page-btn,.feat{transition:background-color 120ms,box-shadow 120ms}
+    .item:has(.title:active),.filters button:active,.page-btn:active,.feat:active{transform:none}
   }
   /* 透明効果を減らす設定の人には、すりガラスを普通の白にする */
   @media (prefers-reduced-transparency:reduce){
