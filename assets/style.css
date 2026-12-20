@@ -1,135 +1,185 @@
-
+/* 近江八幡市.com スタイル（デザイン案A「ひかり」）
+     白を基調に、差し色を1色（水色）だけ使う、すっきりした見た目。
+     押した瞬間に反応する・動きを減らす設定を尊重する、という
+     Apple のデザインの考え方を取り入れている。 */
   :root{
-    --take:#2F6B5B;      /* 青竹 */
-    --wakaba:#8FAE6B;    /* 若葉 */
-    --inaho:#C9A227;     /* 稲穂 */
-    --mizu:#EAF2EE;
-    --ink:#23302C;
-    --ink-soft:#5C6B65;
-    --line:#E2EAE5;
+    --accent:#0b6e8f;      /* 差し色(水色) */
+    --accent-deep:#08516a;
+    --ink:#1d1d1f;         /* 本文 */
+    --ink-soft:#5f6368;    /* 補足 */
+    --ink-faint:#6b7378;   /* 時刻など */
+    --fill:#f1f4f5;        /* 検索欄・ボタンの地 */
+    --line:#e8ecee;
+    --hover:#f4f7f8;
+    --press:#eaf0f2;
 
-    /* カテゴリーごとの色。明るさ・彩度をそろえた落ち着いたトーンで統一し、
-       複数並んでも視覚的にうるさくならないようにしている。 */
-    --c-event:     #2F6B5B; /* 青竹(イベント情報。サイトの基調色をそのまま使用) */
-    --c-kns:       #B4667A; /* 桜色 */
-    --c-kosodate:  #B98A3A; /* 山吹色 */
-    --c-gomi:      #6B7A3A; /* 苔色 */
-    --c-juminhyou: #6B6B99; /* 藤色 */
-    --c-kenkoiryo: #A8465A; /* 紅色 */
-    --c-hikkoshi:  #4A7A96; /* 空色 */
-    --c-okuyami:   #5C5866; /* 鈍色 */
-    --c-kaigo:     #9C5A3C; /* 檜皮色 */
-    --c-zeikin:    #A67C2E; /* 金茶 */
-    --c-kanko:     #3D6B8C; /* 群青 */
-    --c-bunka:     #7A3D52; /* 蘇芳 */
-    --c-shizen:    #5C8A5C; /* 若草 */
-    --c-shigoto:   #7A5C3D; /* 焦茶 */
-    --c-bosai:     #A8543D; /* 茜色 */
-    --c-gyosei:    #445566; /* 鉄紺 */
-    --c-other:     #5C6B65; /* その他(未分類時) */
+    /* カテゴリーごとの色(一覧の小さな丸印に使う) */
+    --c-event:     #0b6e8f;
+    --c-kns:       #B4667A;
+    --c-kosodate:  #B98A3A;
+    --c-gomi:      #6B7A3A;
+    --c-juminhyou: #6B6B99;
+    --c-kenkoiryo: #A8465A;
+    --c-hikkoshi:  #4A7A96;
+    --c-okuyami:   #5C5866;
+    --c-kaigo:     #9C5A3C;
+    --c-zeikin:    #A67C2E;
+    --c-kanko:     #3D6B8C;
+    --c-bunka:     #7A3D52;
+    --c-shizen:    #5C8A5C;
+    --c-shigoto:   #7A5C3D;
+    --c-bosai:     #A8543D;
+    --c-gyosei:    #445566;
+    --c-other:     #5C6B65;
   }
   *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
   body{
     margin:0;background:#fff;color:var(--ink);
-    font-family:"Noto Sans JP",system-ui,sans-serif;font-size:17px;line-height:1.9;
+    font-family:system-ui,-apple-system,"Hiragino Sans","Noto Sans JP",sans-serif;
+    font-size:16px;line-height:1.7;
     -webkit-font-smoothing:antialiased;
   }
-  a{color:inherit}
+  a{color:var(--accent)}
+  a:hover{color:var(--accent-deep)}
 
-  /* --- 朝のヨシ原 --- */
-  .hero{position:relative;overflow:hidden;
-    background:linear-gradient(180deg,#FFFDF6 0%,#F4F9F4 58%,#FFFFFF 100%)}
-  .hero-inner{position:relative;z-index:2;max-width:880px;margin:0 auto;padding:70px 24px 108px;text-align:center}
-  .brand{
-    font-family:"Zen Maru Gothic",system-ui,sans-serif;font-weight:700;margin:0;
-    font-size:clamp(33px,6.2vw,56px);letter-spacing:.04em;color:var(--take);
+  /* --- 上部のバー(すりガラス風。スクロールしても上に残る) --- */
+  .topbar{
+    position:sticky;top:0;z-index:10;
+    background:rgba(255,255,255,.72);
+    -webkit-backdrop-filter:blur(20px) saturate(180%);
+    backdrop-filter:blur(20px) saturate(180%);
+    border-bottom:1px solid var(--line);
   }
-  .lead{margin:16px auto 0;max-width:26em;color:var(--ink-soft);font-size:16px}
-  .reeds{position:absolute;left:0;right:0;bottom:-2px;height:150px;z-index:1}
-  .reeds svg{display:block;width:100%;height:100%}
-  .reed{transform-origin:bottom center;animation:sway 7s ease-in-out infinite}
-  .reed:nth-child(2n){animation-duration:9s;animation-delay:-1.4s}
-  .reed:nth-child(3n){animation-duration:11s;animation-delay:-2.7s}
-  @keyframes sway{0%,100%{transform:rotate(-1.6deg)}50%{transform:rotate(1.8deg)}}
-  .sun{position:absolute;top:44px;right:12%;width:88px;height:88px;border-radius:50%;
-    background:radial-gradient(circle,rgba(201,162,39,.32),rgba(201,162,39,0) 70%);z-index:1}
+  .topbar-inner{max-width:1040px;margin:0 auto;padding:12px 24px;
+    display:flex;flex-wrap:wrap;gap:10px 20px;align-items:center;justify-content:space-between}
+  .brand{display:inline-flex;align-items:center;gap:8px;font-weight:800;font-size:19px;
+    letter-spacing:.01em;color:var(--accent);text-decoration:none}
+  .badge{font-size:11.5px;font-weight:700;color:var(--ink-soft);background:var(--fill);
+    padding:1px 8px;border-radius:999px;letter-spacing:.04em}
+  .toplinks{display:flex;gap:20px;font-size:14px;font-weight:500}
+  .toplinks a{text-decoration:none;padding:8px 0}
 
-  .wrap{max-width:880px;margin:0 auto;padding:0 24px 80px}
-  .notice{background:var(--mizu);border-radius:12px;padding:16px 20px;margin:30px 0 0;
-    font-size:14.5px;color:var(--ink-soft)}
-  .notice strong{color:var(--take);font-weight:700}
+  .wrap{max-width:1040px;margin:0 auto;padding:0 24px 72px}
 
-  .meta-row{display:flex;justify-content:space-between;gap:16px;margin:28px 0 12px;font-size:13.5px;color:var(--ink-soft)}
-  .search-row{margin:0 0 18px}
-  #search-box{width:100%;padding:15px 18px;font:inherit;font-size:16px;background:#fff;color:var(--ink);
-    border:2px solid var(--line);border-radius:12px;outline:none}
-  #search-box:focus{border-color:var(--wakaba);box-shadow:0 0 0 4px rgba(143,174,107,.18)}
+  /* --- 見出し部分 --- */
+  .hero{padding:56px 0 0}
+  .headline{margin:0;font-size:clamp(34px,6vw,60px);line-height:1.08;
+    letter-spacing:-.025em;font-weight:800}
+  .lead{margin:18px 0 0;max-width:34em;font-size:18px;line-height:1.7;color:var(--ink-soft)}
 
-  .filters{display:flex;flex-wrap:wrap;gap:9px;margin:0 0 32px}
-  .filters button{font:inherit;font-size:14.5px;padding:9px 17px;cursor:pointer;color:var(--ink-soft);
-    background:#fff;border:2px solid var(--line);border-radius:999px}
-  .filters button:hover{border-color:var(--wakaba);color:var(--take)}
-  .filters button[aria-pressed="true"]{background:var(--take);border-color:var(--take);color:#fff}
+  /* --- 検索欄 --- */
+  .search-row{margin-top:32px;display:flex;align-items:center;gap:12px;
+    background:var(--fill);border-radius:16px;padding:0 18px;min-height:56px;
+    border:2px solid transparent;transition:border-color 120ms ease-out,background-color 120ms ease-out}
+  .search-row:focus-within{background:#fff;border-color:var(--accent)}
+  .search-icon{flex:none;color:var(--ink-soft)}
+  #search-box{flex:1;min-width:0;border:0;background:transparent;font:inherit;font-size:17px;
+    padding:15px 0;outline:none;color:var(--ink);-webkit-appearance:none;appearance:none}
 
-  .pager{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:36px 0 8px}
-  .page-btn{font:inherit;font-size:14.5px;min-width:40px;padding:8px 12px;cursor:pointer;
-    color:var(--ink-soft);background:#fff;border:2px solid var(--line);border-radius:999px}
-  .page-btn:hover{border-color:var(--wakaba);color:var(--take)}
-  .page-btn[aria-current="page"]{background:var(--take);border-color:var(--take);color:#fff}
-  .page-btn:focus-visible{outline:3px solid var(--inaho);outline-offset:2px}
-  .filters button:focus-visible{outline:3px solid var(--inaho);outline-offset:2px}
+  /* --- カテゴリの絞り込みボタン --- */
+  .filters{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 0}
+  .filters button{font:inherit;font-size:15px;font-weight:500;min-height:44px;padding:0 18px;
+    border:0;border-radius:999px;cursor:pointer;background:var(--fill);color:var(--ink);
+    transition:transform 120ms ease-out,background-color 120ms ease-out}
+  .filters button:hover{background:var(--press)}
+  .filters button:active{transform:scale(.96)}
+  .filters button[aria-pressed="true"]{background:var(--accent);color:#fff}
+  .filters button:focus-visible,.page-btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
 
-  .day-group{margin:0 0 30px}
-  .day-label{display:inline-block;font-family:"Zen Maru Gothic",sans-serif;font-size:15px;font-weight:700;
-    color:#fff;background:var(--take);padding:5px 15px;border-radius:999px;margin:0 0 14px}
-  .items{list-style:none;margin:0;padding:0;display:grid;gap:12px}
-  .item{display:flex;gap:14px;padding:18px 20px;background:#fff;
-    border:1px solid var(--line);border-radius:14px}
-  .item .bar{flex:none;width:5px;border-radius:3px;background:var(--wakaba)}
-  .tag{display:inline-block;font-size:12.5px;color:var(--take);background:var(--mizu);
-    padding:2px 10px;border-radius:999px;margin:0 0 7px}
+  /* --- 一覧 --- */
+  .list-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;margin:48px 0 0}
+  .section-title{margin:0;font-size:24px;letter-spacing:-.01em;font-weight:800}
+  #item-count{font-size:13.5px;color:var(--ink-soft)}
 
-  /* カテゴリー別の色分け。帯線と文字色だけを変え、背景は共通の淡色のまま
-     落ち着かせることで、色数が多くても視覚的にうるさくならないようにしている。 */
-  .item.cat-event     .bar{background:var(--c-event)}     .item.cat-event     .tag{color:var(--c-event)}
-  .item.cat-kns       .bar{background:var(--c-kns)}       .item.cat-kns       .tag{color:var(--c-kns)}
-  .item.cat-kosodate  .bar{background:var(--c-kosodate)}  .item.cat-kosodate  .tag{color:var(--c-kosodate)}
-  .item.cat-gomi      .bar{background:var(--c-gomi)}      .item.cat-gomi      .tag{color:var(--c-gomi)}
-  .item.cat-juminhyou .bar{background:var(--c-juminhyou)} .item.cat-juminhyou .tag{color:var(--c-juminhyou)}
-  .item.cat-kenkoiryo .bar{background:var(--c-kenkoiryo)} .item.cat-kenkoiryo .tag{color:var(--c-kenkoiryo)}
-  .item.cat-hikkoshi  .bar{background:var(--c-hikkoshi)}  .item.cat-hikkoshi  .tag{color:var(--c-hikkoshi)}
-  .item.cat-okuyami   .bar{background:var(--c-okuyami)}   .item.cat-okuyami   .tag{color:var(--c-okuyami)}
-  .item.cat-kaigo     .bar{background:var(--c-kaigo)}     .item.cat-kaigo     .tag{color:var(--c-kaigo)}
-  .item.cat-zeikin    .bar{background:var(--c-zeikin)}    .item.cat-zeikin    .tag{color:var(--c-zeikin)}
-  .item.cat-kanko     .bar{background:var(--c-kanko)}     .item.cat-kanko     .tag{color:var(--c-kanko)}
-  .item.cat-bunka     .bar{background:var(--c-bunka)}     .item.cat-bunka     .tag{color:var(--c-bunka)}
-  .item.cat-shizen    .bar{background:var(--c-shizen)}    .item.cat-shizen    .tag{color:var(--c-shizen)}
-  .item.cat-shigoto   .bar{background:var(--c-shigoto)}   .item.cat-shigoto   .tag{color:var(--c-shigoto)}
-  .item.cat-bosai     .bar{background:var(--c-bosai)}     .item.cat-bosai     .tag{color:var(--c-bosai)}
-  .item.cat-gyosei    .bar{background:var(--c-gyosei)}    .item.cat-gyosei    .tag{color:var(--c-gyosei)}
-  .item.cat-other     .bar{background:var(--c-other)}     .item.cat-other     .tag{color:var(--c-other)}
-  .title{display:block;font-family:"Zen Maru Gothic",sans-serif;font-size:18.5px;font-weight:700;
-    line-height:1.65;color:var(--ink);text-decoration:none}
-  .title:hover{color:var(--take);text-decoration:underline;text-underline-offset:4px}
-  .summary{margin:9px 0 0;font-size:14.5px;line-height:1.95;color:var(--ink-soft)}
-  .url{margin-top:9px;font-size:13px;color:#7C8A84}
+  .day-group{margin-top:26px}
+  .day-label{margin:0;font-size:14px;font-weight:700;color:var(--ink-soft);padding:0 12px 8px}
+  .items{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+  .item{position:relative;display:flex;gap:16px;align-items:baseline;padding:16px 12px;
+    border-bottom:1px solid var(--line);
+    transition:transform 120ms ease-out,background-color 120ms ease-out}
+  .item:hover{background:var(--hover)}
+  /* 押した瞬間に少し縮む(行全体がリンクとして押せる) */
+  .item:has(.title:active){transform:scale(.985);background:var(--press)}
+  .item .time{flex:none;width:44px;font-size:13px;color:var(--ink-faint);font-variant-numeric:tabular-nums}
+  .item .bar{display:none}
+  .item > div{flex:1;min-width:0;display:flex;flex-wrap:wrap;align-items:center;column-gap:8px}
+
+  .title{order:1;flex:0 0 100%;display:block;font-size:17px;line-height:1.55;font-weight:700;
+    letter-spacing:.005em;color:var(--ink);text-decoration:none}
+  /* タイトルのリンクを行全体に広げる */
+  .title::after{content:"";position:absolute;inset:0}
+  .title:hover{color:var(--accent-deep)}
+  .title:focus-visible{outline:none}
+  .item:has(.title:focus-visible){outline:3px solid var(--accent);outline-offset:2px}
+  .summary{order:2;flex:0 0 100%;margin:6px 0 0;font-size:14.5px;line-height:1.85;color:var(--ink-soft)}
+  .tag{order:3;display:inline-flex;align-items:center;gap:8px;margin-top:6px;font-size:13px;color:var(--ink-soft)}
+  .tag::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--c,var(--c-other))}
+  .url{order:4;margin-top:6px;font-size:13px;color:var(--ink-soft)}
+  .url::before{content:"・";color:#aab2b6;margin-right:8px}
+
+  .item.cat-event{--c:var(--c-event)}       .item.cat-kns{--c:var(--c-kns)}
+  .item.cat-kosodate{--c:var(--c-kosodate)} .item.cat-gomi{--c:var(--c-gomi)}
+  .item.cat-juminhyou{--c:var(--c-juminhyou)} .item.cat-kenkoiryo{--c:var(--c-kenkoiryo)}
+  .item.cat-hikkoshi{--c:var(--c-hikkoshi)} .item.cat-okuyami{--c:var(--c-okuyami)}
+  .item.cat-kaigo{--c:var(--c-kaigo)}       .item.cat-zeikin{--c:var(--c-zeikin)}
+  .item.cat-kanko{--c:var(--c-kanko)}       .item.cat-bunka{--c:var(--c-bunka)}
+  .item.cat-shizen{--c:var(--c-shizen)}     .item.cat-shigoto{--c:var(--c-shigoto)}
+  .item.cat-bosai{--c:var(--c-bosai)}       .item.cat-gyosei{--c:var(--c-gyosei)}
+  .item.cat-other{--c:var(--c-other)}
+
   .state{padding:52px 0;text-align:center;color:var(--ink-soft)}
 
-  .about{margin-top:56px;padding:24px 22px;background:var(--mizu);border-radius:14px;font-size:14.5px;line-height:1.95;color:var(--ink-soft)}
-  .about h2{margin:0 0 10px;font-family:"Zen Maru Gothic",sans-serif;font-size:18px;color:var(--take)}
-  .about h3{margin:18px 0 6px;font-family:"Zen Maru Gothic",sans-serif;font-size:15.5px;color:var(--ink)}
+  /* --- ページ送り --- */
+  .pager{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:36px 0 8px}
+  .page-btn{font:inherit;font-size:14.5px;min-width:44px;min-height:44px;padding:0 12px;cursor:pointer;
+    color:var(--ink);background:var(--fill);border:0;border-radius:999px;
+    transition:transform 120ms ease-out,background-color 120ms ease-out}
+  .page-btn:hover{background:var(--press)}
+  .page-btn:active{transform:scale(.96)}
+  .page-btn[aria-current="page"]{background:var(--accent);color:#fff}
+
+  /* --- 非公式のお知らせ・サイトについて・フッター --- */
+  .notice{margin-top:56px;padding:20px 22px;border-radius:18px;background:var(--fill);
+    font-size:14px;line-height:1.85;color:var(--ink-soft)}
+  .notice strong{color:var(--ink)}
+
+  .about{margin-top:20px;padding:24px 22px;border-radius:18px;background:var(--fill);
+    font-size:14.5px;line-height:1.95;color:var(--ink-soft)}
+  .about h2{margin:0 0 10px;font-size:19px;font-weight:800;letter-spacing:-.01em;color:var(--ink)}
+  .about h3{margin:18px 0 6px;font-size:15.5px;font-weight:700;color:var(--ink)}
   .about p{margin:6px 0}
   .about ul{margin:6px 0 0;padding-left:1.3em}
   .about li{margin:2px 0}
 
-  footer.site{margin-top:46px;padding-top:24px;border-top:1px solid var(--line);font-size:13.5px;color:var(--ink-soft)}
+  footer.site{margin-top:40px;padding-top:22px;border-top:1px solid var(--line);font-size:13.5px;color:var(--ink-soft)}
   footer.site p{margin:6px 0}
-  footer.site a{color:var(--take);text-decoration:underline;text-underline-offset:2px}
+  footer.site a{text-decoration:underline;text-underline-offset:2px}
 
   @media (max-width:640px){
-    .hero-inner{padding:52px 20px 86px}
+    .topbar-inner{padding:10px 20px}
     .wrap{padding:0 20px 60px}
-    .sun{right:6%;width:64px;height:64px}
+    .hero{padding-top:40px}
+    .lead{font-size:16.5px}
+    .item{gap:10px;padding:14px 8px}
+    .item .time{width:40px;font-size:12.5px}
+    .title{font-size:16px}
+    #search-box{font-size:16px}
+    .url{flex:0 0 100%;margin-top:2px}
+    .url::before{content:none}
   }
-  @media (prefers-reduced-motion:reduce){ .reed{animation:none} }
 
+  /* 動きを減らす設定の人には、縮む動きを使わない */
+  @media (prefers-reduced-motion:reduce){
+    .item,.filters button,.page-btn{transition:background-color 120ms}
+    .item:has(.title:active),.filters button:active,.page-btn:active{transform:none}
+  }
+  /* 透明効果を減らす設定の人には、すりガラスを普通の白にする */
+  @media (prefers-reduced-transparency:reduce){
+    .topbar{background:#fff;-webkit-backdrop-filter:none;backdrop-filter:none}
+  }
+  /* コントラストを上げる設定の人には、線と補足の文字を濃くする */
+  @media (prefers-contrast:more){
+    :root{--line:#9aa3a8;--ink-soft:#3c4043;--ink-faint:#3c4043}
+    .filters button,.page-btn{border:1.5px solid #3c4043}
+  }
