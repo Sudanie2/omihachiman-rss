@@ -6,7 +6,7 @@
     <atom:link href="https://sudanie2.github.io/omihachiman-rss/rss.xml" rel="self" type="application/rss+xml"/>
     <description>近江八幡市に関する各種公式サイトの新着情報をまとめた非公式RSSです。</description>
     <language>ja</language>
-    <lastBuildDate>Mon, 21 Dec 2026 15:05:28 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 17:57:26 +0000</lastBuildDate>
     <item>
       <title>令和8年度公共ホール邦楽活性化事業「近江八幡 はるかぜ 邦楽コンサート」</title>
       <link>https://omi8man-ch.jp/20270221-1139/</link>
@@ -96,6 +96,12 @@
       <link>https://www.kyoto-np.co.jp/articles/-/1846119</link>
       <guid isPermaLink="true">https://www.kyoto-np.co.jp/articles/-/1846119</guid>
       <pubDate>Fri, 18 Dec 2026 06:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>令和8年度 第2回近江八幡市文化財保護審議会 審議速報</title>
+      <link>https://www.city.omihachiman.lg.jp/kanko/rekishi/1/42916.html</link>
+      <guid isPermaLink="true">https://www.city.omihachiman.lg.jp/kanko/rekishi/1/42916.html</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0900</pubDate>
     </item>
     <item>
       <title>近江八幡市広告入りおくやみハンドブック製作事業に関する募集について</title>
@@ -2400,12 +2406,6 @@
       <link>https://www.kenkou1.com/outpatient/iryouhi_raku-da/</link>
       <guid isPermaLink="true">https://www.kenkou1.com/outpatient/iryouhi_raku-da/</guid>
       <pubDate>Wed, 30 Sep 2026 13:14:22 +0900</pubDate>
-    </item>
-    <item>
-      <title>放課後児童クラブ利用児童の保護者育児休業取得に伴う取扱いの変更について</title>
-      <link>https://www.city.omihachiman.lg.jp/soshiki/kosodateseisaku/7/42572.html</link>
-      <guid isPermaLink="true">https://www.city.omihachiman.lg.jp/soshiki/kosodateseisaku/7/42572.html</guid>
-      <pubDate>Wed, 30 Sep 2026 00:00:00 +0900</pubDate>
     </item>
   </channel>
 </rss>
