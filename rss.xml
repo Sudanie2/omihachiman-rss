@@ -6,7 +6,7 @@
     <atom:link href="https://sudanie2.github.io/omihachiman-rss/rss.xml" rel="self" type="application/rss+xml"/>
     <description>近江八幡市に関する各種公式サイトの新着情報をまとめた非公式RSSです。</description>
     <language>ja</language>
-    <lastBuildDate>Mon, 21 Dec 2026 05:30:08 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 15:05:28 +0000</lastBuildDate>
     <item>
       <title>令和8年度公共ホール邦楽活性化事業「近江八幡 はるかぜ 邦楽コンサート」</title>
       <link>https://omi8man-ch.jp/20270221-1139/</link>
@@ -516,6 +516,12 @@
       <link>https://higashiomi-omihachiman.goguynet.jp/2026/12/01/jyoumon/</link>
       <guid isPermaLink="true">https://higashiomi-omihachiman.goguynet.jp/2026/12/01/jyoumon/</guid>
       <pubDate>Mon, 30 Nov 2026 21:39:49 +0000</pubDate>
+    </item>
+    <item>
+      <title>水稲有機栽培講習会の開催について</title>
+      <link>https://www.city.omihachiman.lg.jp/soshiki/nogyou_shinko/nougyou/osirase/42745.html</link>
+      <guid isPermaLink="true">https://www.city.omihachiman.lg.jp/soshiki/nogyou_shinko/nougyou/osirase/42745.html</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0900</pubDate>
     </item>
     <item>
       <title>市民共生センター臨時休館のお知らせ</title>
@@ -2399,12 +2405,6 @@
       <title>放課後児童クラブ利用児童の保護者育児休業取得に伴う取扱いの変更について</title>
       <link>https://www.city.omihachiman.lg.jp/soshiki/kosodateseisaku/7/42572.html</link>
       <guid isPermaLink="true">https://www.city.omihachiman.lg.jp/soshiki/kosodateseisaku/7/42572.html</guid>
-      <pubDate>Wed, 30 Sep 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>消費者教育出前講座 (R8.9.28_開催報告・西上田いきいき体操教室)</title>
-      <link>https://www.city.omihachiman.lg.jp/soshiki/jinken/shohi/demaekoza/42545.html</link>
-      <guid isPermaLink="true">https://www.city.omihachiman.lg.jp/soshiki/jinken/shohi/demaekoza/42545.html</guid>
       <pubDate>Wed, 30 Sep 2026 00:00:00 +0900</pubDate>
     </item>
   </channel>
