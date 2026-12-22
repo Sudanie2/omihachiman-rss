@@ -6,7 +6,7 @@
     <atom:link href="https://sudanie2.github.io/omihachiman-rss/rss.xml" rel="self" type="application/rss+xml"/>
     <description>近江八幡市に関する各種公式サイトの新着情報をまとめた非公式RSSです。</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 22 Dec 2026 06:42:15 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 08:56:34 +0000</lastBuildDate>
     <item>
       <title>テレはち（12月第3週）年末年始の市役所閉庁期間中の戸籍の届出、水道管の凍結防止について</title>
       <link>https://www.youtube.com/watch?v=b5-a4uYnqTk</link>
@@ -24,6 +24,12 @@
       <link>https://higashiomi-omihachiman.goguynet.jp/2026/12/22/hachimanmon-3/</link>
       <guid isPermaLink="true">https://higashiomi-omihachiman.goguynet.jp/2026/12/22/hachimanmon-3/</guid>
       <pubDate>Mon, 21 Dec 2026 21:39:42 +0000</pubDate>
+    </item>
+    <item>
+      <title>安土学区・老蘇学区共同　新春かるた大会</title>
+      <link>https://www.zd.ztv.ne.jp/azuchi-cc/osirase.html</link>
+      <guid isPermaLink="false">https://www.zd.ztv.ne.jp/azuchi-cc/osirase.html#20990222</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0900</pubDate>
     </item>
     <item>
       <title>令和8年度公共ホール邦楽活性化事業「近江八幡 はるかぜ 邦楽コンサート」</title>
@@ -2400,12 +2406,6 @@
       <link>https://omihachiman-classicfes.jp/news/541.html</link>
       <guid isPermaLink="true">https://omihachiman-classicfes.jp/news/541.html</guid>
       <pubDate>Thu, 01 Oct 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>近江八幡市がハリセンボン起用のPR動画　「近江牛だけじゃねーよ！」</title>
-      <link>https://omihachiman.keizai.biz/headline/204/</link>
-      <guid isPermaLink="true">https://omihachiman.keizai.biz/headline/204/</guid>
-      <pubDate>Wed, 30 Sep 2026 19:16:58 +0900</pubDate>
     </item>
   </channel>
 </rss>
