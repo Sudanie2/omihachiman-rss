@@ -6,7 +6,7 @@
     <atom:link href="https://sudanie2.github.io/omihachiman-rss/rss.xml" rel="self" type="application/rss+xml"/>
     <description>近江八幡市に関する各種公式サイトの新着情報をまとめた非公式RSSです。</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 22 Dec 2026 08:56:34 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 14:00:34 +0000</lastBuildDate>
     <item>
       <title>テレはち（12月第3週）年末年始の市役所閉庁期間中の戸籍の届出、水道管の凍結防止について</title>
       <link>https://www.youtube.com/watch?v=b5-a4uYnqTk</link>
@@ -44,6 +44,12 @@
       <pubDate>Sun, 20 Dec 2026 21:39:28 +0000</pubDate>
     </item>
     <item>
+      <title>スマートフォン教室</title>
+      <link>https://www.city.omihachiman.lg.jp/soshiki/joho_seisaku/Kensyu_Kousyu/42950.html</link>
+      <guid isPermaLink="true">https://www.city.omihachiman.lg.jp/soshiki/joho_seisaku/Kensyu_Kousyu/42950.html</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
       <title>市民バス「市役所」バス停への停車につきまして</title>
       <link>https://www.city.omihachiman.lg.jp/soshiki/kotsu/akakonbus/42951.html</link>
       <guid isPermaLink="true">https://www.city.omihachiman.lg.jp/soshiki/kotsu/akakonbus/42951.html</guid>
@@ -78,6 +84,12 @@
       <link>https://www.kyoto-np.co.jp/articles/-/1846916</link>
       <guid isPermaLink="true">https://www.kyoto-np.co.jp/articles/-/1846916</guid>
       <pubDate>Sat, 19 Dec 2026 05:43:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>新庁舎竣工式を開催しました</title>
+      <link>https://www.city.omihachiman.lg.jp/soshiki/kan-zai/chosha/4/42956.html</link>
+      <guid isPermaLink="true">https://www.city.omihachiman.lg.jp/soshiki/kan-zai/chosha/4/42956.html</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0900</pubDate>
     </item>
     <item>
       <title>左義長ダシ引継ぎ式　＃近江八幡 ＃左義長</title>
@@ -2393,18 +2405,6 @@
       <title>「八幡山ロープウェー フォトコンテスト」を開催します！</title>
       <link>https://www.ohmitetudo.co.jp/file.jsp?id=20870</link>
       <guid isPermaLink="true">https://www.ohmitetudo.co.jp/file.jsp?id=20870</guid>
-      <pubDate>Thu, 01 Oct 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>グリーン購入・エシカル消費の推進について(はちまんECOインフォVol.3 )</title>
-      <link>https://www.city.omihachiman.lg.jp/soshiki/kankyoseisaku/hachimanecoinfo/42485.html</link>
-      <guid isPermaLink="true">https://www.city.omihachiman.lg.jp/soshiki/kankyoseisaku/hachimanecoinfo/42485.html</guid>
-      <pubDate>Thu, 01 Oct 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>オペレッタ《こうもり》について</title>
-      <link>https://omihachiman-classicfes.jp/news/541.html</link>
-      <guid isPermaLink="true">https://omihachiman-classicfes.jp/news/541.html</guid>
       <pubDate>Thu, 01 Oct 2026 00:00:00 +0900</pubDate>
     </item>
   </channel>
