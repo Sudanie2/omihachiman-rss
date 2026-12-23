@@ -6,10 +6,10 @@
   const AREA_CODE = '250010'; // 滋賀県南部(近江八幡市を含む)
 
   const ICONS = {
-    sun: '<svg viewBox="0 0 24 24" fill="none" stroke="#c9741a" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M19.1 4.9l-1.8 1.8M6.7 17.3l-1.8 1.8"/></svg>',
-    cloud: '<svg viewBox="0 0 24 24" fill="none" stroke="#6b7a86" stroke-width="2" stroke-linejoin="round"><path d="M7 18h10a4 4 0 0 0 .6-7.96A6 6 0 0 0 6.2 9.6 4.2 4.2 0 0 0 7 18z"/></svg>',
-    rain: '<svg viewBox="0 0 24 24" fill="none" stroke="#1f6fb2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 0 1 18 0zM12 12v6.5a2.2 2.2 0 0 1-4.4 0M12 2v1"/></svg>',
-    snow: '<svg viewBox="0 0 24 24" fill="none" stroke="#4a8fb8" stroke-width="2" stroke-linecap="round"><path d="M12 3v18M4.2 7.5l15.6 9M4.2 16.5l15.6-9"/></svg>'
+    sun: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#c9741a" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M19.1 4.9l-1.8 1.8M6.7 17.3l-1.8 1.8"/></svg>',
+    cloud: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#6b7a86" stroke-width="2" stroke-linejoin="round"><path d="M7 18h10a4 4 0 0 0 .6-7.96A6 6 0 0 0 6.2 9.6 4.2 4.2 0 0 0 7 18z"/></svg>',
+    rain: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1f6fb2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 0 1 18 0zM12 12v6.5a2.2 2.2 0 0 1-4.4 0M12 2v1"/></svg>',
+    snow: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#4a8fb8" stroke-width="2" stroke-linecap="round"><path d="M12 3v18M4.2 7.5l15.6 9M4.2 16.5l15.6-9"/></svg>'
   };
   const WORDS = [['晴', 'sun'], ['くもり', 'cloud'], ['雨', 'rain'], ['雪', 'snow']];
 
