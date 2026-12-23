@@ -6,7 +6,13 @@
     <atom:link href="https://sudanie2.github.io/omihachiman-rss/rss.xml" rel="self" type="application/rss+xml"/>
     <description>近江八幡市に関する各種公式サイトの新着情報をまとめた非公式RSSです。</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 23 Dec 2026 02:16:45 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 05:58:14 +0000</lastBuildDate>
+    <item>
+      <title>年末年始等のあかこんバスの運行について【2026年度】</title>
+      <link>https://www.city.omihachiman.lg.jp/soshiki/kotsu/akakonbus/42969.html</link>
+      <guid isPermaLink="true">https://www.city.omihachiman.lg.jp/soshiki/kotsu/akakonbus/42969.html</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
     <item>
       <title>年末年始休業のお知らせ</title>
       <link>https://8cci.com/topics/2026/122294/</link>
@@ -210,6 +216,12 @@
       <link>https://www.omi8man-kenkofureai.jp/news/detail.php?no=668</link>
       <guid isPermaLink="true">https://www.omi8man-kenkofureai.jp/news/detail.php?no=668</guid>
       <pubDate>Wed, 16 Dec 2026 14:59:43 +0900</pubDate>
+    </item>
+    <item>
+      <title>令和8年度第3回環境審議会を開催します</title>
+      <link>https://www.city.omihachiman.lg.jp/soshiki/kankyoseisaku/keikakusingi/kankyosingikai/42964.html</link>
+      <guid isPermaLink="true">https://www.city.omihachiman.lg.jp/soshiki/kankyoseisaku/keikakusingi/kankyosingikai/42964.html</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0900</pubDate>
     </item>
     <item>
       <title>近江八幡市地域おこし協力隊の紹介</title>
@@ -486,6 +498,18 @@
       <link>https://www.city.omihachiman.lg.jp/news/29751.html</link>
       <guid isPermaLink="false">https://www.city.omihachiman.lg.jp/news/29751.html#20261204</guid>
       <pubDate>Fri, 04 Dec 2026 08:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>建設リサイクル法に関すること</title>
+      <link>https://www.city.omihachiman.lg.jp/soshiki/kenchiku/risaikuru/42844.html</link>
+      <guid isPermaLink="true">https://www.city.omihachiman.lg.jp/soshiki/kenchiku/risaikuru/42844.html</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>建設リサイクル法の届出のオンライン申請について</title>
+      <link>https://www.city.omihachiman.lg.jp/soshiki/kenchiku/risaikuru/42845.html</link>
+      <guid isPermaLink="true">https://www.city.omihachiman.lg.jp/soshiki/kenchiku/risaikuru/42845.html</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0900</pubDate>
     </item>
     <item>
       <title>令和8年度第2回近江八幡市公共下水道事業審議会の開催について</title>
@@ -2381,30 +2405,6 @@
       <title>火葬炉設備改修工事について</title>
       <link>https://www.city.omihachiman.lg.jp/soshiki/sazanami/42619.html</link>
       <guid isPermaLink="true">https://www.city.omihachiman.lg.jp/soshiki/sazanami/42619.html</guid>
-      <pubDate>Thu, 01 Oct 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>幼児教育・保育の無償化の概要</title>
-      <link>https://www.city.omihachiman.lg.jp/soshiki/youji/riyou/musyouka/42535.html</link>
-      <guid isPermaLink="true">https://www.city.omihachiman.lg.jp/soshiki/youji/riyou/musyouka/42535.html</guid>
-      <pubDate>Thu, 01 Oct 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>令和8年度第1回近江八幡市公共下水道事業審議会の開催について</title>
-      <link>https://www.city.omihachiman.lg.jp/gyosei/kokai/27052.html</link>
-      <guid isPermaLink="true">https://www.city.omihachiman.lg.jp/gyosei/kokai/27052.html</guid>
-      <pubDate>Thu, 01 Oct 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>令和8年度第1回近江八幡市水道事業運営委員会の開催について</title>
-      <link>https://www.city.omihachiman.lg.jp/gyosei/kokai/4408.html</link>
-      <guid isPermaLink="true">https://www.city.omihachiman.lg.jp/gyosei/kokai/4408.html</guid>
-      <pubDate>Thu, 01 Oct 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>余暇カレンダー(10月)</title>
-      <link>https://www.city.omihachiman.lg.jp/soshiki/shougai/event/42582.html</link>
-      <guid isPermaLink="true">https://www.city.omihachiman.lg.jp/soshiki/shougai/event/42582.html</guid>
       <pubDate>Thu, 01 Oct 2026 00:00:00 +0900</pubDate>
     </item>
   </channel>
