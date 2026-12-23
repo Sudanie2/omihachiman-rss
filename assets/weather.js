@@ -45,9 +45,8 @@
 
   function dayHtml(label, f) {
     const icons = f.kinds.map((k) => ICONS[k]).join('<i>/</i>');
-    const pop = f.pop === null ? '' : `<small>${f.pop}%</small>`;
     const title = `${label}：${f.text}` + (f.pop === null ? '' : `（降水確率 最大${f.pop}%）`);
-    return `<span class="wx-day" role="img" aria-label="${title}" title="${title}">${label} ${icons}${pop}</span>`;
+    return `<span class="wx-day" role="img" aria-label="${title}" title="${title}">${label} ${icons}</span>`;
   }
 
   fetch(DATA_URL)
