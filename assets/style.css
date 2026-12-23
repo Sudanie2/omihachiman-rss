@@ -206,3 +206,24 @@
     :root{--line:#9aa3a8;--ink-soft:#3c4043;--ink-faint:#3c4043}
     .filters button,.page-btn{border:1.5px solid #3c4043}
   }
+
+  /* --- 天気(今日・明日) --- */
+  .wx{display:flex;align-items:center;flex-wrap:wrap;column-gap:14px;font-size:13px;color:var(--ink-soft)}
+  .wx-days{display:contents}
+  .wx-day{display:inline-flex;align-items:center;gap:4px;white-space:nowrap}
+  .wx-day svg{width:18px;height:18px}
+  .wx-day i{font-style:normal;color:#aab2b6}
+  .wx-day small{font-size:12px;margin-left:2px}
+  .wx a{text-decoration:none;font-weight:500;white-space:nowrap}
+  .wx-source{font-size:11px;color:var(--ink-faint);white-space:nowrap}
+  .wx-source[hidden]{display:none}
+  .wx-in-bar{margin-right:auto;margin-left:6px}
+  .wx-below{display:none}
+  /* 画面が狭いときは、バーの外に出してスクロールで流れるようにする */
+  @media (max-width:900px){
+    .wx-in-bar{display:none}
+    .wx-below{display:flex;max-width:1040px;margin:0 auto;padding:10px 24px 0}
+  }
+  @media (max-width:640px){
+    .wx-below{padding:10px 20px 0}
+  }
