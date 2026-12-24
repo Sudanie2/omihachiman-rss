@@ -6,7 +6,19 @@
     <atom:link href="https://sudanie2.github.io/omihachiman-rss/rss.xml" rel="self" type="application/rss+xml"/>
     <description>近江八幡市に関する各種公式サイトの新着情報をまとめた非公式RSSです。</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 23 Dec 2026 05:58:14 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 02:34:16 +0000</lastBuildDate>
+    <item>
+      <title>【かわらミュージアム】2027年1月休館日のお知らせ</title>
+      <link>https://www.omihachiman-shiryoukan-kawara.jp/news/%e3%80%90%e3%81%8b%e3%82%8f%e3%82%89%e3%83%9f%e3%83%a5%e3%83%bc%e3%82%b8%e3%82%a2%e3%83%a0%e3%80%912027%e5%b9%b41%e6%9c%88%e4%bc%91%e9%a4%a8%e6%97%a5%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b/</link>
+      <guid isPermaLink="true">https://www.omihachiman-shiryoukan-kawara.jp/news/%e3%80%90%e3%81%8b%e3%82%8f%e3%82%89%e3%83%9f%e3%83%a5%e3%83%bc%e3%82%b8%e3%82%a2%e3%83%a0%e3%80%912027%e5%b9%b41%e6%9c%88%e4%bc%91%e9%a4%a8%e6%97%a5%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b/</guid>
+      <pubDate>Thu, 24 Dec 2026 01:59:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>【近江八幡市】世界でたった1体の恐竜を生み出す新たな体験型エンターテインメント「ディノコア創世記　～ジェネシス～」が、12月26日と27日に開催予定</title>
+      <link>https://higashiomi-omihachiman.goguynet.jp/2026/12/24/dino/</link>
+      <guid isPermaLink="true">https://higashiomi-omihachiman.goguynet.jp/2026/12/24/dino/</guid>
+      <pubDate>Wed, 23 Dec 2026 21:39:29 +0000</pubDate>
+    </item>
     <item>
       <title>年末年始等のあかこんバスの運行について【2026年度】</title>
       <link>https://www.city.omihachiman.lg.jp/soshiki/kotsu/akakonbus/42969.html</link>
@@ -2393,18 +2405,6 @@
       <title>11月のコーナー展示</title>
       <link>https://library.city.omihachiman.shiga.jp/tenji/?id=18</link>
       <guid isPermaLink="true">https://library.city.omihachiman.shiga.jp/tenji/?id=18</guid>
-      <pubDate>Thu, 01 Oct 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>10月のコーナー展示</title>
-      <link>https://library.city.omihachiman.shiga.jp/tenji/?id=12</link>
-      <guid isPermaLink="true">https://library.city.omihachiman.shiga.jp/tenji/?id=12</guid>
-      <pubDate>Thu, 01 Oct 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>火葬炉設備改修工事について</title>
-      <link>https://www.city.omihachiman.lg.jp/soshiki/sazanami/42619.html</link>
-      <guid isPermaLink="true">https://www.city.omihachiman.lg.jp/soshiki/sazanami/42619.html</guid>
       <pubDate>Thu, 01 Oct 2026 00:00:00 +0900</pubDate>
     </item>
   </channel>
