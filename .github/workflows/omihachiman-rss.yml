@@ -68,9 +68,9 @@ jobs:
       - name: Collect from list pages
         run: |
           python scripts/fetch_list_sources.py
-      - name: Collect Tabelog new-open shops
-        run: |
-          python scripts/fetch_tabelog_newopen.py
+      # 食べログ(新規オープン)の収集は2026年12月に停止した。
+      # 相手サイトが自動アクセスを断っており、開始以来1件も取得できていなかったため。
+      # (scripts/fetch_tabelog_newopen.py は残してあるが、ここからは呼ばない)
       - name: Collect Omihachiman council video
         run: |
           python scripts/fetch_council_video.py
