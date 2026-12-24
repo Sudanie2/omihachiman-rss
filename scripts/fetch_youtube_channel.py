@@ -6,6 +6,13 @@
 YouTube自身のRSS機能(/feeds/videos.xml)はrobots.txtで明示的に禁止されて
 いるため使わない。代わりに公式に用意されているYouTube Data API v3を使う。
 
+動画の一覧は、チャンネルの「アップロード動画」の再生リスト(playlistItems)から取る。
+以前は検索機能(search)を使っていたが、検索は一部の動画(ショート動画など)が
+結果に出てこないことがあり、エラーにならないまま取りこぼしていた
+(2026年12月の点検で、直近15本のうち4本の抜けを確認)。
+再生リストは公開された動画がすべて新しい順に並ぶため、抜けが起きにくい。
+1回の利用枠の消費も、検索の100に対して1で済む。
+
 APIキーは環境変数 YOUTUBE_API_KEY から読む(GitHub Secretsに登録)。
 キーが設定されていない場合は、エラーにせず静かにスキップする
 (他のソースの収集を止めないため)。
@@ -29,8 +36,12 @@ from common import (
 
 CHANNEL_ID = "UCgmIt67Nqoxbv-yRa3BmyBg"  # 近江八幡市公式YouTubeチャンネル
 SOURCE_NAME = "近江八幡市公式YouTubeチャンネル"
-API_URL = "https://www.googleapis.com/youtube/v3/search"
-MAX_RESULTS = 15  # 1回の実行で確認する最新本数
+# 「アップロード動画」の再生リストのIDは、チャンネルIDの先頭 "UC" を "UU" に替えたもの
+UPLOADS_PLAYLIST_ID = "UU" + CHANNEL_ID[2:]
+API_URL = "https://www.googleapis.com/youtube/v3/playlistItems"
+MAX_RESULTS = 30  # 1回の実行で確認する最新本数(過去の取りこぼしも拾えるよう多めにする)
+# 非公開・削除された動画は、題名がこの文字になって返ってくる。載せない。
+UNAVAILABLE_TITLES = {"Private video", "Deleted video"}
 
 
 def main():
@@ -41,11 +52,9 @@ def main():
 
     params = {
         "key": api_key,
-        "channelId": CHANNEL_ID,
-        "part": "snippet",
-        "order": "date",
+        "playlistId": UPLOADS_PLAYLIST_ID,
+        "part": "snippet,contentDetails",
         "maxResults": MAX_RESULTS,
-        "type": "video",
     }
     resp = requests.get(API_URL, params=params, timeout=15)
 
@@ -62,11 +71,14 @@ def main():
     known_updates = {}
 
     for entry in data.get("items", []):
-        video_id = (entry.get("id") or {}).get("videoId")
+        details = entry.get("contentDetails") or {}
         snippet = entry.get("snippet") or {}
+        video_id = details.get("videoId") or (snippet.get("resourceId") or {}).get("videoId")
         title = (snippet.get("title") or "").strip()
-        published = snippet.get("publishedAt")  # 例: 2026-09-01T01:00:00Z
-        if not video_id or not title:
+        # videoPublishedAt = 動画が公開された日時(例: 2026-09-01T01:00:00Z)。
+        # snippet.publishedAt は「再生リストに入った日時」で、通常は同じだが念のため後回しにする。
+        published = details.get("videoPublishedAt") or snippet.get("publishedAt")
+        if not video_id or not title or title in UNAVAILABLE_TITLES:
             continue
 
         url = normalize_url(f"https://www.youtube.com/watch?v={video_id}")
