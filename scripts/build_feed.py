@@ -78,7 +78,7 @@ def build_rss(items) -> str:
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>近江八幡市.com</title>
-    <link>https://www.city.omihachiman.lg.jp/index.html</link>
+    <link>{SITE_URL}</link>
     <atom:link href="{FEED_URL}" rel="self" type="application/rss+xml"/>
     <description>近江八幡市に関する各種公式サイトの新着情報をまとめた非公式RSSです。</description>
     <language>ja</language>
