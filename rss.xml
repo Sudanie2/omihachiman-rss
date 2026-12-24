@@ -6,7 +6,13 @@
     <atom:link href="https://sudanie2.github.io/omihachiman-rss/rss.xml" rel="self" type="application/rss+xml"/>
     <description>近江八幡市に関する各種公式サイトの新着情報をまとめた非公式RSSです。</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 24 Dec 2026 06:03:10 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 08:54:46 +0000</lastBuildDate>
+    <item>
+      <title>１２月定例記者会見</title>
+      <link>https://www.youtube.com/watch?v=juLN84hSJr0</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=juLN84hSJr0</guid>
+      <pubDate>Thu, 24 Dec 2026 15:13:54 +0900</pubDate>
+    </item>
     <item>
       <title>2026年12月号</title>
       <link>https://www.zd.ztv.ne.jp/azuchi-cc/azuchi-wa/2027-01-wa.pdf</link>
@@ -24,6 +30,12 @@
       <link>https://higashiomi-omihachiman.goguynet.jp/2026/12/24/dino/</link>
       <guid isPermaLink="true">https://higashiomi-omihachiman.goguynet.jp/2026/12/24/dino/</guid>
       <pubDate>Wed, 23 Dec 2026 21:39:29 +0000</pubDate>
+    </item>
+    <item>
+      <title>こども性暴力防止法 (日本版DBS) の施行について</title>
+      <link>https://www.city.omihachiman.lg.jp/kosodate/42954.html</link>
+      <guid isPermaLink="true">https://www.city.omihachiman.lg.jp/kosodate/42954.html</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0900</pubDate>
     </item>
     <item>
       <title>年末年始等のあかこんバスの運行について【2026年度】</title>
@@ -78,6 +90,12 @@
       <link>https://higashiomi-omihachiman.goguynet.jp/2026/12/22/hachimanmon-3/</link>
       <guid isPermaLink="true">https://higashiomi-omihachiman.goguynet.jp/2026/12/22/hachimanmon-3/</guid>
       <pubDate>Mon, 21 Dec 2026 21:39:42 +0000</pubDate>
+    </item>
+    <item>
+      <title>令和8年度 第2回 近江八幡市公共下水道事業審議会 審議速報</title>
+      <link>https://www.city.omihachiman.lg.jp/gyosei/shingikai/26609.html</link>
+      <guid isPermaLink="true">https://www.city.omihachiman.lg.jp/gyosei/shingikai/26609.html</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0900</pubDate>
     </item>
     <item>
       <title>安土学区・老蘇学区共同　新春かるた大会</title>
@@ -2388,24 +2406,6 @@
       <link>https://higashiomi-omihachiman.goguynet.jp/2026/10/01/nobumaru-13/</link>
       <guid isPermaLink="true">https://higashiomi-omihachiman.goguynet.jp/2026/10/01/nobumaru-13/</guid>
       <pubDate>Wed, 30 Sep 2026 21:39:22 +0000</pubDate>
-    </item>
-    <item>
-      <title>令和7年度決算</title>
-      <link>https://www.city.omihachiman.lg.jp/soshiki/zaisei/1/1/kessan/42505.html</link>
-      <guid isPermaLink="true">https://www.city.omihachiman.lg.jp/soshiki/zaisei/1/1/kessan/42505.html</guid>
-      <pubDate>Thu, 01 Oct 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>広報おうみはちまん10月号</title>
-      <link>https://www.city.omihachiman.lg.jp/material/files/group/106/202610allmihiraki-1.pdf</link>
-      <guid isPermaLink="true">https://www.city.omihachiman.lg.jp/material/files/group/106/202610allmihiraki-1.pdf</guid>
-      <pubDate>Thu, 01 Oct 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>11月のコーナー展示</title>
-      <link>https://library.city.omihachiman.shiga.jp/tenji/?id=18</link>
-      <guid isPermaLink="true">https://library.city.omihachiman.shiga.jp/tenji/?id=18</guid>
-      <pubDate>Thu, 01 Oct 2026 00:00:00 +0900</pubDate>
     </item>
   </channel>
 </rss>
