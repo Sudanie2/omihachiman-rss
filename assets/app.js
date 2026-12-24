@@ -224,7 +224,7 @@
       return;
     }
     list.innerHTML = picked.map((it, i) => `
-      <a class="feat feat-${i + 1}" href="${it.link}" target="_blank" rel="noopener">
+      <a class="feat feat-${i + 1}" href="${safeUrl(it.link)}" target="_blank" rel="noopener">
         <span class="feat-meta">${escapeHtml(it.tags[0] ? it.tags[0].label : 'ニュース')} ・ ${escapeHtml(it.sourceLabel)}</span>
         <span class="feat-title">${escapeHtml(it.title)}</span>
         <span class="feat-date">${formatShortDate(it.date)}</span>
@@ -289,7 +289,7 @@
             <span class="bar" aria-hidden="true"></span>
             <div>
               <span class="tag">${it.tags.map((t) => escapeHtml(t.label)).join(' / ') || 'その他'}</span>
-              <a class="title" href="${it.link}" target="_blank" rel="noopener">${escapeHtml(it.title)}</a>
+              <a class="title" href="${safeUrl(it.link)}" target="_blank" rel="noopener">${escapeHtml(it.title)}</a>
               ${it.summary ? `<p class="summary">${escapeHtml(it.summary)}</p>` : ''}
               <div class="url">出典：${escapeHtml(it.sourceLabel)}</div>
             </div>
@@ -322,6 +322,15 @@
 
   function escapeHtml(s) {
     return s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+  }
+
+  // リンク先のアドレスを、画面に埋め込んでも安全な形にする。
+  // 収集先のデータに想定外の文字やアドレスが混ざっていても、
+  // http / https 以外(javascript: など)は開かせず、記号で画面が壊れないようにする。
+  function safeUrl(url) {
+    const u = String(url || '').trim();
+    if (!/^https?:\/\//i.test(u)) return '#';
+    return escapeHtml(u).replace(/"/g, '&quot;').replace(/'/g, '&#39;');
   }
 
   function buildFilters() {
