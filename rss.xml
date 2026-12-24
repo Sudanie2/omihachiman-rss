@@ -2,11 +2,11 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>近江八幡市.com</title>
-    <link>https://www.city.omihachiman.lg.jp/index.html</link>
+    <link>https://sudanie2.github.io/omihachiman-rss/</link>
     <atom:link href="https://sudanie2.github.io/omihachiman-rss/rss.xml" rel="self" type="application/rss+xml"/>
     <description>近江八幡市に関する各種公式サイトの新着情報をまとめた非公式RSSです。</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 24 Dec 2026 11:32:58 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 13:50:25 +0000</lastBuildDate>
     <item>
       <title>１２月定例記者会見</title>
       <link>https://www.youtube.com/watch?v=juLN84hSJr0</link>
@@ -30,6 +30,18 @@
       <link>https://higashiomi-omihachiman.goguynet.jp/2026/12/24/dino/</link>
       <guid isPermaLink="true">https://higashiomi-omihachiman.goguynet.jp/2026/12/24/dino/</guid>
       <pubDate>Wed, 23 Dec 2026 21:39:29 +0000</pubDate>
+    </item>
+    <item>
+      <title>パスワードを忘れた場合の再設定について</title>
+      <link>https://library.city.omihachiman.shiga.jp/news/?id=14</link>
+      <guid isPermaLink="true">https://library.city.omihachiman.shiga.jp/news/?id=14</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>消費者教育出前講座 (R8.12.22_開催報告・三楽キッズクラブ桐原東)</title>
+      <link>https://www.city.omihachiman.lg.jp/soshiki/jinken/shohi/demaekoza/42921.html</link>
+      <guid isPermaLink="true">https://www.city.omihachiman.lg.jp/soshiki/jinken/shohi/demaekoza/42921.html</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0900</pubDate>
     </item>
     <item>
       <title>12月24日【びわ湖放送ニュース】新しい冬の風物詩に 八幡堀でサンタがＳＵＰ</title>
@@ -1352,6 +1364,12 @@
       <pubDate>Fri, 06 Nov 2026 00:00:00 +0900</pubDate>
     </item>
     <item>
+      <title>近江八幡警察署の活動（11月5日更新）</title>
+      <link>https://www.pref.shiga.lg.jp/police/sikumi/profile/303371/318537.html</link>
+      <guid isPermaLink="false">https://www.pref.shiga.lg.jp/police/sikumi/profile/303371/318537.html#undated-afc4256f18</guid>
+      <pubDate>Thu, 05 Nov 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
       <title>第2回近江八幡市手話施策推進会議・第5回近江八幡市コミュニケーション施策推進会議速報について</title>
       <link>https://www.city.omihachiman.lg.jp/soshiki/shougai/gyousei/kyougikai/42717.html</link>
       <guid isPermaLink="true">https://www.city.omihachiman.lg.jp/soshiki/shougai/gyousei/kyougikai/42717.html</guid>
@@ -2388,24 +2406,6 @@
       <link>https://www.webaminchu.jp/news/15090/</link>
       <guid isPermaLink="true">https://www.webaminchu.jp/news/15090/</guid>
       <pubDate>Fri, 02 Oct 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>第１回近江八幡音楽祭の開催のお知らせ</title>
-      <link>https://omihachiman-classicfes.jp/news/548.html</link>
-      <guid isPermaLink="true">https://omihachiman-classicfes.jp/news/548.html</guid>
-      <pubDate>Fri, 02 Oct 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>春の沖島で桜さんぽ。静かな島で出会う特別な景色</title>
-      <link>https://www.omi8.com/stories/detail_173.html</link>
-      <guid isPermaLink="true">https://www.omi8.com/stories/detail_173.html</guid>
-      <pubDate>Thu, 01 Oct 2026 01:21:03 +0000</pubDate>
-    </item>
-    <item>
-      <title>下水道事業への官民連携手法導入可能性に係る説明会及びマーケットサウンディングの実施について</title>
-      <link>https://www.city.omihachiman.lg.jp/news/42593.html</link>
-      <guid isPermaLink="true">https://www.city.omihachiman.lg.jp/news/42593.html</guid>
-      <pubDate>Thu, 01 Oct 2026 09:00:00 +0900</pubDate>
     </item>
   </channel>
 </rss>
