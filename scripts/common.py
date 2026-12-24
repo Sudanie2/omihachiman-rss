@@ -24,7 +24,14 @@ import requests
 from bs4 import BeautifulSoup
 
 # ---- 定数 ----
-USER_AGENT = "OmihachimanRSSBot/1.0 (+personal monitoring; contact: TS/KURA)"
+# 相手サイトに名乗る名前。運営者の個人名や所属は入れず、
+# このサイトのアドレスと問い合わせフォームを連絡先として示す。
+# 先頭の "OmihachimanRSSBot" は robots.txt の判定に使われるので変えない。
+USER_AGENT = (
+    "OmihachimanRSSBot/1.0 "
+    "(+https://sudanie2.github.io/omihachiman-rss/; "
+    "contact: https://sudanie2.github.io/omihachiman-rss/contact.html)"
+)
 REQUEST_TIMEOUT_SEC = 15
 REQUEST_INTERVAL_SEC = 1.0
 JST = timezone(timedelta(hours=9))
