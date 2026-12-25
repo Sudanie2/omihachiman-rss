@@ -6,7 +6,31 @@
     <atom:link href="https://sudanie2.github.io/omihachiman-rss/rss.xml" rel="self" type="application/rss+xml"/>
     <description>近江八幡市に関する各種公式サイトの新着情報をまとめた非公式RSSです。</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 24 Dec 2026 15:43:56 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 02:33:22 +0000</lastBuildDate>
+    <item>
+      <title>企画展「近江商人～江戸以来の歴史と伝統をひもとく～」／あきんどセミナー in 松阪</title>
+      <link>https://www.omi8.com/event/detail_1300.html</link>
+      <guid isPermaLink="true">https://www.omi8.com/event/detail_1300.html</guid>
+      <pubDate>Fri, 25 Dec 2026 02:32:36 +0000</pubDate>
+    </item>
+    <item>
+      <title>滋賀県近江八幡市の企業2社が基金に計20万円寄付　琵琶湖の環境保全に協力</title>
+      <link>https://www.kyoto-np.co.jp/articles/-/1850016</link>
+      <guid isPermaLink="true">https://www.kyoto-np.co.jp/articles/-/1850016</guid>
+      <pubDate>Fri, 25 Dec 2026 10:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>近江商人から学ぶエシカルカレッジ開催レポート・ステップアップ編</title>
+      <link>https://www.youtube.com/watch?v=-s4eBSQM6DU</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=-s4eBSQM6DU</guid>
+      <pubDate>Fri, 25 Dec 2026 09:28:48 +0900</pubDate>
+    </item>
+    <item>
+      <title>近江商人から学ぶエシカルカレッジ開催レポート・キッズ編</title>
+      <link>https://www.youtube.com/watch?v=GEadTtu0FEE</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=GEadTtu0FEE</guid>
+      <pubDate>Fri, 25 Dec 2026 09:15:31 +0900</pubDate>
+    </item>
     <item>
       <title>一般献血の実施について</title>
       <link>https://www.city.omihachiman.lg.jp/news/42320.html</link>
@@ -2382,30 +2406,6 @@
       <link>https://www.omi8.com/spot/detail_1137.html</link>
       <guid isPermaLink="true">https://www.omi8.com/spot/detail_1137.html</guid>
       <pubDate>Fri, 02 Oct 2026 08:35:46 +0000</pubDate>
-    </item>
-    <item>
-      <title>安土城築城450年で周遊謎解き　織田信長ゆかりの城下町を巡る</title>
-      <link>https://omihachiman.keizai.biz/headline/205/</link>
-      <guid isPermaLink="true">https://omihachiman.keizai.biz/headline/205/</guid>
-      <pubDate>Fri, 02 Oct 2026 15:40:23 +0900</pubDate>
-    </item>
-    <item>
-      <title>村雲御所瑞龍寺</title>
-      <link>https://www.omi8.com/spot/detail_1010.html</link>
-      <guid isPermaLink="true">https://www.omi8.com/spot/detail_1010.html</guid>
-      <pubDate>Fri, 02 Oct 2026 05:33:34 +0000</pubDate>
-    </item>
-    <item>
-      <title>安土城築城450年記念「信長・戦国めぐりパスポート」</title>
-      <link>https://www.omi8.com/event/detail_1279.html</link>
-      <guid isPermaLink="true">https://www.omi8.com/event/detail_1279.html</guid>
-      <pubDate>Fri, 02 Oct 2026 05:33:33 +0000</pubDate>
-    </item>
-    <item>
-      <title>【クラブハリエ編】近江牛だけじゃねーよ！ハリセンボンと滋賀県近江八幡市の魅力に迫る！</title>
-      <link>https://www.youtube.com/watch?v=SejdLREFsLo</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=SejdLREFsLo</guid>
-      <pubDate>Fri, 02 Oct 2026 14:00:19 +0900</pubDate>
     </item>
   </channel>
 </rss>
