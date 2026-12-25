@@ -6,7 +6,7 @@
     <atom:link href="https://sudanie2.github.io/omihachiman-rss/rss.xml" rel="self" type="application/rss+xml"/>
     <description>近江八幡市に関する各種公式サイトの新着情報をまとめた非公式RSSです。</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 25 Dec 2026 09:04:58 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 11:36:37 +0000</lastBuildDate>
     <item>
       <title>近江八幡の八幡堀でサンタクロースがSUP　ごみ拾いも</title>
       <link>https://omihachiman.keizai.biz/headline/228/</link>
@@ -54,6 +54,12 @@
       <link>https://www.youtube.com/watch?v=GEadTtu0FEE</link>
       <guid isPermaLink="true">https://www.youtube.com/watch?v=GEadTtu0FEE</guid>
       <pubDate>Fri, 25 Dec 2026 09:15:31 +0900</pubDate>
+    </item>
+    <item>
+      <title>降雪に伴うあかこんバスの運行について</title>
+      <link>https://www.city.omihachiman.lg.jp/news/40905.html</link>
+      <guid isPermaLink="true">https://www.city.omihachiman.lg.jp/news/40905.html</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0900</pubDate>
     </item>
     <item>
       <title>一般献血の実施について</title>
@@ -140,15 +146,15 @@
       <pubDate>Thu, 24 Dec 2026 00:00:00 +0900</pubDate>
     </item>
     <item>
-      <title>令和8年度 第2回 近江八幡市水道事業運営委員会 審議速報</title>
-      <link>https://www.city.omihachiman.lg.jp/gyosei/shingikai/26585.html</link>
-      <guid isPermaLink="true">https://www.city.omihachiman.lg.jp/gyosei/shingikai/26585.html</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
       <title>市・県民税の申告書の早期提出にご協力をお願いします</title>
       <link>https://www.city.omihachiman.lg.jp/kurashi/zeikin/20607.html</link>
       <guid isPermaLink="true">https://www.city.omihachiman.lg.jp/kurashi/zeikin/20607.html</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>令和8年度 第2回 近江八幡市水道事業運営委員会 審議速報</title>
+      <link>https://www.city.omihachiman.lg.jp/gyosei/shingikai/26585.html</link>
+      <guid isPermaLink="true">https://www.city.omihachiman.lg.jp/gyosei/shingikai/26585.html</guid>
       <pubDate>Wed, 23 Dec 2026 00:00:00 +0900</pubDate>
     </item>
     <item>
@@ -2403,12 +2409,6 @@
       <title>令和8年度第2回近江八幡市障害福祉計画等策定委員会の開催について</title>
       <link>https://www.city.omihachiman.lg.jp/soshiki/shougai/gyousei/kyougikai/41765.html</link>
       <guid isPermaLink="true">https://www.city.omihachiman.lg.jp/soshiki/shougai/gyousei/kyougikai/41765.html</guid>
-      <pubDate>Mon, 05 Oct 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>令和8年度 第2回文化振興審議会議事録を公開します</title>
-      <link>https://www.city.omihachiman.lg.jp/soshiki/kanko/3_1/sinngikai/42541.html</link>
-      <guid isPermaLink="true">https://www.city.omihachiman.lg.jp/soshiki/kanko/3_1/sinngikai/42541.html</guid>
       <pubDate>Mon, 05 Oct 2026 00:00:00 +0900</pubDate>
     </item>
   </channel>
