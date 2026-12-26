@@ -6,7 +6,13 @@
     <atom:link href="https://sudanie2.github.io/omihachiman-rss/rss.xml" rel="self" type="application/rss+xml"/>
     <description>近江八幡市に関する各種公式サイトの新着情報をまとめた非公式RSSです。</description>
     <language>ja</language>
-    <lastBuildDate>Sat, 26 Dec 2026 02:21:45 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 05:52:15 +0000</lastBuildDate>
+    <item>
+      <title>2027年も良い年でありますように</title>
+      <link>https://azuchi-museum.blogspot.com/2026/12/2027-2026-1227-httpswww.html</link>
+      <guid isPermaLink="true">https://azuchi-museum.blogspot.com/2026/12/2027-2026-1227-httpswww.html</guid>
+      <pubDate>Sat, 26 Dec 2026 09:00:00 +0900</pubDate>
+    </item>
     <item>
       <title>【東近江市・近江八幡市】12月26日から両林道が通行止めに。表参道の林道は来年3月、裏参道の林道は来年1月5日から再び開通する見込みです</title>
       <link>https://higashiomi-omihachiman.goguynet.jp/2026/12/26/kannonshoji-4/</link>
@@ -2404,12 +2410,6 @@
       <link>https://higashiomi-omihachiman.goguynet.jp/2026/10/05/sportsfes/</link>
       <guid isPermaLink="true">https://higashiomi-omihachiman.goguynet.jp/2026/10/05/sportsfes/</guid>
       <pubDate>Sun, 04 Oct 2026 21:39:35 +0000</pubDate>
-    </item>
-    <item>
-      <title>第１回近江八幡音楽祭を開催しました～文芸セミナリヨコンサート～</title>
-      <link>https://omihachiman-classicfes.jp/news/577.html</link>
-      <guid isPermaLink="true">https://omihachiman-classicfes.jp/news/577.html</guid>
-      <pubDate>Mon, 05 Oct 2026 00:00:00 +0900</pubDate>
     </item>
   </channel>
 </rss>
