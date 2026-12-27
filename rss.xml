@@ -6,7 +6,13 @@
     <atom:link href="https://sudanie2.github.io/omihachiman-rss/rss.xml" rel="self" type="application/rss+xml"/>
     <description>近江八幡市に関する各種公式サイトの新着情報をまとめた非公式RSSです。</description>
     <language>ja</language>
-    <lastBuildDate>Sun, 27 Dec 2026 11:14:10 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 13:11:27 +0000</lastBuildDate>
+    <item>
+      <title>ASOBIWA HACHIMAN GATE</title>
+      <link>https://www.omi8.com/spot/detail_1146.html</link>
+      <guid isPermaLink="true">https://www.omi8.com/spot/detail_1146.html</guid>
+      <pubDate>Sun, 27 Dec 2026 13:10:54 +0000</pubDate>
+    </item>
     <item>
       <title>令和９年丁未新春行事について</title>
       <link>https://himure.jp/%e4%bb%a4%e5%92%8c%ef%bc%99%e5%b9%b4%e4%b8%81%e6%9c%aa%e6%96%b0%e6%98%a5%e8%a1%8c%e4%ba%8b%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6/</link>
@@ -2403,12 +2409,6 @@
       <title>【近江牛編】近江牛だけじゃねーよ！ハリセンボンと滋賀県近江八幡市の魅力に迫る！</title>
       <link>https://www.youtube.com/watch?v=cJH-02aIHqI</link>
       <guid isPermaLink="true">https://www.youtube.com/watch?v=cJH-02aIHqI</guid>
-      <pubDate>Mon, 05 Oct 2026 15:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>KLAVIER QUARTETT  ~ 絢爛のロマン ~  チケット情報</title>
-      <link>https://www.city.omihachiman.lg.jp/news/42248.html</link>
-      <guid isPermaLink="false">https://www.city.omihachiman.lg.jp/news/42248.html#20261005</guid>
       <pubDate>Mon, 05 Oct 2026 15:00:00 +0900</pubDate>
     </item>
   </channel>
