@@ -6,12 +6,18 @@
     <atom:link href="https://sudanie2.github.io/omihachiman-rss/rss.xml" rel="self" type="application/rss+xml"/>
     <description>近江八幡市に関する各種公式サイトの新着情報をまとめた非公式RSSです。</description>
     <language>ja</language>
-    <lastBuildDate>Sun, 27 Dec 2026 01:31:11 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 11:14:10 +0000</lastBuildDate>
     <item>
       <title>令和９年丁未新春行事について</title>
       <link>https://himure.jp/%e4%bb%a4%e5%92%8c%ef%bc%99%e5%b9%b4%e4%b8%81%e6%9c%aa%e6%96%b0%e6%98%a5%e8%a1%8c%e4%ba%8b%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6/</link>
       <guid isPermaLink="true">https://himure.jp/%e4%bb%a4%e5%92%8c%ef%bc%99%e5%b9%b4%e4%b8%81%e6%9c%aa%e6%96%b0%e6%98%a5%e8%a1%8c%e4%ba%8b%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6/</guid>
       <pubDate>Sun, 27 Dec 2026 01:15:33 +0000</pubDate>
+    </item>
+    <item>
+      <title>【お知らせ】年末年始近江八幡・安土エリアの観光施設・駐車場 営業＆休館情報（2026‐2027年)｜お知らせ</title>
+      <link>https://www.omi8.com/news/detail_64.html</link>
+      <guid isPermaLink="true">https://www.omi8.com/news/detail_64.html</guid>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 +0900</pubDate>
     </item>
     <item>
       <title>2027年も良い年でありますように</title>
@@ -2404,12 +2410,6 @@
       <link>https://www.city.omihachiman.lg.jp/news/42248.html</link>
       <guid isPermaLink="false">https://www.city.omihachiman.lg.jp/news/42248.html#20261005</guid>
       <pubDate>Mon, 05 Oct 2026 15:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>ニューイヤーコンサート2027 in 近江八幡</title>
-      <link>https://omi8man-ch.jp/20270131-856/</link>
-      <guid isPermaLink="true">https://omi8man-ch.jp/20270131-856/</guid>
-      <pubDate>Mon, 05 Oct 2026 03:21:13 +0000</pubDate>
     </item>
   </channel>
 </rss>
