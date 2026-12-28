@@ -6,7 +6,31 @@
     <atom:link href="https://sudanie2.github.io/omihachiman-rss/rss.xml" rel="self" type="application/rss+xml"/>
     <description>近江八幡市に関する各種公式サイトの新着情報をまとめた非公式RSSです。</description>
     <language>ja</language>
-    <lastBuildDate>Sun, 27 Dec 2026 15:21:42 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 06:12:51 +0000</lastBuildDate>
+    <item>
+      <title>【お知らせ】年末年始 休園日は12/28~R9年1/4です。</title>
+      <link>https://www.omi8man-kenkofureai.jp/news/detail.php?no=671</link>
+      <guid isPermaLink="true">https://www.omi8man-kenkofureai.jp/news/detail.php?no=671</guid>
+      <pubDate>Mon, 28 Dec 2026 15:12:28 +0900</pubDate>
+    </item>
+    <item>
+      <title>【お知らせ】屋根付き多目的広場・サッカー場 R9年2月度のご利用受付を開始します</title>
+      <link>https://www.omi8man-kenkofureai.jp/news/detail.php?no=670</link>
+      <guid isPermaLink="true">https://www.omi8man-kenkofureai.jp/news/detail.php?no=670</guid>
+      <pubDate>Mon, 28 Dec 2026 15:12:28 +0900</pubDate>
+    </item>
+    <item>
+      <title>近江八幡市キャラクター運動会</title>
+      <link>https://www.youtube.com/watch?v=j2mmzOf1acY</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=j2mmzOf1acY</guid>
+      <pubDate>Mon, 28 Dec 2026 12:00:17 +0900</pubDate>
+    </item>
+    <item>
+      <title>【生活福祉資金貸付相談のご予約について】</title>
+      <link>https://ohshakyo.or.jp/pages/176/detail=1/b_id=614/r_id=801</link>
+      <guid isPermaLink="true">https://ohshakyo.or.jp/pages/176/detail=1/b_id=614/r_id=801</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
     <item>
       <title>1月のイベントカレンダーを作成しました</title>
       <link>https://www.city.omihachiman.lg.jp/news/27608.html</link>
@@ -2386,30 +2410,6 @@
       <link>https://omihachiman-classicfes.jp/news/579.html</link>
       <guid isPermaLink="true">https://omihachiman-classicfes.jp/news/579.html</guid>
       <pubDate>Tue, 06 Oct 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>ガチャフェス 2026の開催について</title>
-      <link>https://www.city.omihachiman.lg.jp/news/31318.html</link>
-      <guid isPermaLink="true">https://www.city.omihachiman.lg.jp/news/31318.html</guid>
-      <pubDate>Tue, 06 Oct 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>令和8年度第2回環境審議会の会議速報ついて</title>
-      <link>https://www.city.omihachiman.lg.jp/soshiki/kankyoseisaku/keikakusingi/kankyosingikai/42575.html</link>
-      <guid isPermaLink="true">https://www.city.omihachiman.lg.jp/soshiki/kankyoseisaku/keikakusingi/kankyosingikai/42575.html</guid>
-      <pubDate>Tue, 06 Oct 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>何度も行きたくなる！近江牛の工場見学へ行こう！</title>
-      <link>https://www.omi8.com/stories/detail_167.html</link>
-      <guid isPermaLink="true">https://www.omi8.com/stories/detail_167.html</guid>
-      <pubDate>Mon, 05 Oct 2026 09:06:12 +0000</pubDate>
-    </item>
-    <item>
-      <title>【近江牛編】近江牛だけじゃねーよ！ハリセンボンと滋賀県近江八幡市の魅力に迫る！</title>
-      <link>https://www.youtube.com/watch?v=cJH-02aIHqI</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=cJH-02aIHqI</guid>
-      <pubDate>Mon, 05 Oct 2026 15:00:00 +0900</pubDate>
     </item>
   </channel>
 </rss>
