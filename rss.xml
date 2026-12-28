@@ -6,7 +6,13 @@
     <atom:link href="https://sudanie2.github.io/omihachiman-rss/rss.xml" rel="self" type="application/rss+xml"/>
     <description>近江八幡市に関する各種公式サイトの新着情報をまとめた非公式RSSです。</description>
     <language>ja</language>
-    <lastBuildDate>Mon, 28 Dec 2026 19:00:25 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 22:25:30 +0000</lastBuildDate>
+    <item>
+      <title>【東近江市・近江八幡市】もしもの時の備え。年末年始も開院する休日急患診療所や、いざという時にアドバイスが受けられる救急電話相談について</title>
+      <link>https://higashiomi-omihachiman.goguynet.jp/2026/12/29/sinryoujyo/</link>
+      <guid isPermaLink="true">https://higashiomi-omihachiman.goguynet.jp/2026/12/29/sinryoujyo/</guid>
+      <pubDate>Mon, 28 Dec 2026 21:39:05 +0000</pubDate>
+    </item>
     <item>
       <title>赤ちゃんが生まれたご家庭を応援します</title>
       <link>https://www.youtube.com/watch?v=aw4b7ODQFEc</link>
@@ -48,6 +54,12 @@
       <link>https://www.youtube.com/watch?v=j2mmzOf1acY</link>
       <guid isPermaLink="true">https://www.youtube.com/watch?v=j2mmzOf1acY</guid>
       <pubDate>Mon, 28 Dec 2026 12:00:17 +0900</pubDate>
+    </item>
+    <item>
+      <title>「お誕生おめでとう健やか祝金」の廃止について</title>
+      <link>https://www.city.omihachiman.lg.jp/soshiki/shien/tanjyou/42979.html</link>
+      <guid isPermaLink="true">https://www.city.omihachiman.lg.jp/soshiki/shien/tanjyou/42979.html</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0900</pubDate>
     </item>
     <item>
       <title>データサイエンス入門クラブ参加者募集</title>
@@ -146,6 +158,48 @@
       <pubDate>Fri, 25 Dec 2026 09:15:31 +0900</pubDate>
     </item>
     <item>
+      <title>安土町常楽寺循環型生活圏整備地区地区計画</title>
+      <link>https://www.city.omihachiman.lg.jp/soshiki/toshi/1_1/chikukeikaku/43001.html</link>
+      <guid isPermaLink="true">https://www.city.omihachiman.lg.jp/soshiki/toshi/1_1/chikukeikaku/43001.html</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>市道黒橋八木線沿道サービス振興地区地区計画</title>
+      <link>https://www.city.omihachiman.lg.jp/soshiki/toshi/1_1/chikukeikaku/43002.html</link>
+      <guid isPermaLink="true">https://www.city.omihachiman.lg.jp/soshiki/toshi/1_1/chikukeikaku/43002.html</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>小船木町循環型生活圏整備地区地区計画</title>
+      <link>https://www.city.omihachiman.lg.jp/soshiki/toshi/1_1/chikukeikaku/43003.html</link>
+      <guid isPermaLink="true">https://www.city.omihachiman.lg.jp/soshiki/toshi/1_1/chikukeikaku/43003.html</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>県道326号沿道工業振興地区地区計画</title>
+      <link>https://www.city.omihachiman.lg.jp/soshiki/toshi/1_1/chikukeikaku/43004.html</link>
+      <guid isPermaLink="true">https://www.city.omihachiman.lg.jp/soshiki/toshi/1_1/chikukeikaku/43004.html</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>西本郷町商業機能交流拠点地区地区計画</title>
+      <link>https://www.city.omihachiman.lg.jp/soshiki/toshi/1_1/chikukeikaku/43005.html</link>
+      <guid isPermaLink="true">https://www.city.omihachiman.lg.jp/soshiki/toshi/1_1/chikukeikaku/43005.html</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>土田町南田循環型生活圏整備地区地区計画</title>
+      <link>https://www.city.omihachiman.lg.jp/soshiki/toshi/1_1/chikukeikaku/43007.html</link>
+      <guid isPermaLink="true">https://www.city.omihachiman.lg.jp/soshiki/toshi/1_1/chikukeikaku/43007.html</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>国道8号石寺平田活性化地区計画</title>
+      <link>https://www.city.omihachiman.lg.jp/soshiki/toshi/1_1/chikukeikaku/43008.html</link>
+      <guid isPermaLink="true">https://www.city.omihachiman.lg.jp/soshiki/toshi/1_1/chikukeikaku/43008.html</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
       <title>降雪に伴うあかこんバスの運行について</title>
       <link>https://www.city.omihachiman.lg.jp/news/40905.html</link>
       <guid isPermaLink="true">https://www.city.omihachiman.lg.jp/news/40905.html</guid>
@@ -234,6 +288,12 @@
       <link>https://www.webaminchu.jp/news/15442/</link>
       <guid isPermaLink="true">https://www.webaminchu.jp/news/15442/</guid>
       <pubDate>Thu, 24 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>市・県民税特別徴収に関する届出書等</title>
+      <link>https://www.city.omihachiman.lg.jp/soshiki/zeimu/tokutyoutodokede.html</link>
+      <guid isPermaLink="true">https://www.city.omihachiman.lg.jp/soshiki/zeimu/tokutyoutodokede.html</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0900</pubDate>
     </item>
     <item>
       <title>市・県民税の申告書の早期提出にご協力をお願いします</title>
@@ -2350,66 +2410,6 @@
       <link>https://www.city.omihachiman.lg.jp/juyo_info/18354.html</link>
       <guid isPermaLink="false">https://www.city.omihachiman.lg.jp/juyo_info/18354.html#20261008</guid>
       <pubDate>Thu, 08 Oct 2026 08:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>【東近江市・近江八幡市】滋賀県と桃鉄、初のタイアップイベント！　「桃鉄とびわ湖一周！目指せ近江の億万長者」が来年1月4日まで実施されます</title>
-      <link>https://higashiomi-omihachiman.goguynet.jp/2026/10/08/momotetu/</link>
-      <guid isPermaLink="true">https://higashiomi-omihachiman.goguynet.jp/2026/10/08/momotetu/</guid>
-      <pubDate>Wed, 07 Oct 2026 21:39:24 +0000</pubDate>
-    </item>
-    <item>
-      <title>消費者教育出前講座 (R8.10.3_開催報告・友定町老人クラブ)</title>
-      <link>https://www.city.omihachiman.lg.jp/soshiki/jinken/shohi/demaekoza/42599.html</link>
-      <guid isPermaLink="true">https://www.city.omihachiman.lg.jp/soshiki/jinken/shohi/demaekoza/42599.html</guid>
-      <pubDate>Thu, 08 Oct 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>東おうみ合同マルシェ</title>
-      <link>https://www.omi8.com/event/detail_1286.html</link>
-      <guid isPermaLink="true">https://www.omi8.com/event/detail_1286.html</guid>
-      <pubDate>Wed, 07 Oct 2026 11:09:15 +0000</pubDate>
-    </item>
-    <item>
-      <title>近江八幡の元小学校図工室ギャラリーで中学1年生・野田康晴さん初個展</title>
-      <link>https://omihachiman.keizai.biz/headline/207/</link>
-      <guid isPermaLink="true">https://omihachiman.keizai.biz/headline/207/</guid>
-      <pubDate>Wed, 07 Oct 2026 16:10:27 +0900</pubDate>
-    </item>
-    <item>
-      <title>【観光スポット編】近江牛だけじゃねーよ！ハリセンボンと滋賀県近江八幡市の魅力に迫る！</title>
-      <link>https://www.youtube.com/watch?v=POhqq3oiqxk</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=POhqq3oiqxk</guid>
-      <pubDate>Wed, 07 Oct 2026 15:00:36 +0900</pubDate>
-    </item>
-    <item>
-      <title>安土城築城450年記念 令和8年度秋季特別展 「天下人の城下町 安土」10/10 開催！</title>
-      <link>https://azuchi-museum.blogspot.com/2026/10/4508-1010-1010-2026101020261115-9171630.html</link>
-      <guid isPermaLink="true">https://azuchi-museum.blogspot.com/2026/10/4508-1010-1010-2026101020261115-9171630.html</guid>
-      <pubDate>Wed, 07 Oct 2026 12:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>テレはち（10月第1週）ピンクリボン運動</title>
-      <link>https://www.youtube.com/watch?v=runj5op3w7M</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=runj5op3w7M</guid>
-      <pubDate>Wed, 07 Oct 2026 10:49:41 +0900</pubDate>
-    </item>
-    <item>
-      <title>【近江八幡市】ウクライナ現代美術をけん引する美術家ニキータ・カダンさんのトークイベントも。浄厳院国際芸術祭が10月24日からスタートする予定です</title>
-      <link>https://higashiomi-omihachiman.goguynet.jp/2026/10/07/jogonin-2/</link>
-      <guid isPermaLink="true">https://higashiomi-omihachiman.goguynet.jp/2026/10/07/jogonin-2/</guid>
-      <pubDate>Tue, 06 Oct 2026 21:39:43 +0000</pubDate>
-    </item>
-    <item>
-      <title>第1回近江八幡市伝統的建造物群保存地区防災計画策定委員会の開催について</title>
-      <link>https://www.city.omihachiman.lg.jp/kanko/rekishi/1/2/20868.html</link>
-      <guid isPermaLink="true">https://www.city.omihachiman.lg.jp/kanko/rekishi/1/2/20868.html</guid>
-      <pubDate>Wed, 07 Oct 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>衣類・羽毛布団の回収イベント</title>
-      <link>https://www.city.omihachiman.lg.jp/soshiki/kankyo/event/25912.html</link>
-      <guid isPermaLink="true">https://www.city.omihachiman.lg.jp/soshiki/kankyo/event/25912.html</guid>
-      <pubDate>Wed, 07 Oct 2026 00:00:00 +0900</pubDate>
     </item>
   </channel>
 </rss>
