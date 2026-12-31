@@ -6,12 +6,18 @@
     <atom:link href="https://sudanie2.github.io/omihachiman-rss/rss.xml" rel="self" type="application/rss+xml"/>
     <description>近江八幡市に関する各種公式サイトの新着情報をまとめた非公式RSSです。</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 31 Dec 2026 16:24:04 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 19:53:39 +0000</lastBuildDate>
     <item>
       <title>2027市長新春トーク</title>
       <link>https://www.youtube.com/watch?v=jjySzL1A2hw</link>
       <guid isPermaLink="true">https://www.youtube.com/watch?v=jjySzL1A2hw</guid>
       <pubDate>Fri, 01 Jan 2027 00:00:03 +0900</pubDate>
+    </item>
+    <item>
+      <title>2027年市長新春トーク</title>
+      <link>https://www.city.omihachiman.lg.jp/soshiki/hisho_koho/4/42901.html</link>
+      <guid isPermaLink="true">https://www.city.omihachiman.lg.jp/soshiki/hisho_koho/4/42901.html</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0900</pubDate>
     </item>
     <item>
       <title>近江八幡警察署の活動（9月21日）</title>
@@ -2404,12 +2410,6 @@
       <link>https://since.or.jp/news/11010/</link>
       <guid isPermaLink="true">https://since.or.jp/news/11010/</guid>
       <pubDate>Fri, 09 Oct 2026 08:33:24 +0000</pubDate>
-    </item>
-    <item>
-      <title>第26回東近江医療圏がん診療公開講座の開催について</title>
-      <link>https://www.kenkou1.com/news/20251111/index.html</link>
-      <guid isPermaLink="true">https://www.kenkou1.com/news/20251111/index.html</guid>
-      <pubDate>Fri, 09 Oct 2026 10:00:00 +0900</pubDate>
     </item>
   </channel>
 </rss>
