@@ -6,7 +6,13 @@
     <atom:link href="https://sudanie2.github.io/omihachiman-rss/rss.xml" rel="self" type="application/rss+xml"/>
     <description>近江八幡市に関する各種公式サイトの新着情報をまとめた非公式RSSです。</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 29 Dec 2026 04:19:56 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 02:37:09 +0000</lastBuildDate>
+    <item>
+      <title>【東近江市・近江八幡市】本年もご愛読、まことにありがとうございました！　2026年PVランキング・トップ10！　今年もっとも読まれた記事は？</title>
+      <link>https://higashiomi-omihachiman.goguynet.jp/2026/12/31/ranking-5/</link>
+      <guid isPermaLink="true">https://higashiomi-omihachiman.goguynet.jp/2026/12/31/ranking-5/</guid>
+      <pubDate>Wed, 30 Dec 2026 21:39:56 +0000</pubDate>
+    </item>
     <item>
       <title>近江八幡のクラブハリエでバレンタインコレクション　新作ホワイトチョコも</title>
       <link>https://omihachiman.keizai.biz/headline/230/</link>
@@ -2404,12 +2410,6 @@
       <link>https://www.city.omihachiman.lg.jp/news/42601.html</link>
       <guid isPermaLink="true">https://www.city.omihachiman.lg.jp/news/42601.html</guid>
       <pubDate>Thu, 08 Oct 2026 15:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>八幡堀まつり</title>
-      <link>https://www.omihachiman-shiryoukan-kawara.jp/news/%e5%85%ab%e5%b9%a1%e5%a0%80%e3%81%be%e3%81%a4%e3%82%8a/</link>
-      <guid isPermaLink="true">https://www.omihachiman-shiryoukan-kawara.jp/news/%e5%85%ab%e5%b9%a1%e5%a0%80%e3%81%be%e3%81%a4%e3%82%8a/</guid>
-      <pubDate>Thu, 08 Oct 2026 05:46:36 +0000</pubDate>
     </item>
   </channel>
 </rss>
