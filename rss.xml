@@ -6,12 +6,18 @@
     <atom:link href="https://sudanie2.github.io/omihachiman-rss/rss.xml" rel="self" type="application/rss+xml"/>
     <description>近江八幡市に関する各種公式サイトの新着情報をまとめた非公式RSSです。</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 31 Dec 2026 19:53:39 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 12:50:47 +0000</lastBuildDate>
     <item>
       <title>2027市長新春トーク</title>
       <link>https://www.youtube.com/watch?v=jjySzL1A2hw</link>
       <guid isPermaLink="true">https://www.youtube.com/watch?v=jjySzL1A2hw</guid>
       <pubDate>Fri, 01 Jan 2027 00:00:03 +0900</pubDate>
+    </item>
+    <item>
+      <title>狂犬病予防法施行規則の一部を改正する省令について(令和9年3月2日施行予定)</title>
+      <link>https://www.city.omihachiman.lg.jp/soshiki/kankyo/1_2/42658.html</link>
+      <guid isPermaLink="true">https://www.city.omihachiman.lg.jp/soshiki/kankyo/1_2/42658.html</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0900</pubDate>
     </item>
     <item>
       <title>2027年市長新春トーク</title>
@@ -2404,12 +2410,6 @@
       <link>https://www.omi8.com/event/detail_1283.html</link>
       <guid isPermaLink="true">https://www.omi8.com/event/detail_1283.html</guid>
       <pubDate>Fri, 09 Oct 2026 09:04:28 +0000</pubDate>
-    </item>
-    <item>
-      <title>【参加者募集】あなたの得意を、誰かの笑顔に。Sinceと一緒に活動する仲間を募集します！</title>
-      <link>https://since.or.jp/news/11010/</link>
-      <guid isPermaLink="true">https://since.or.jp/news/11010/</guid>
-      <pubDate>Fri, 09 Oct 2026 08:33:24 +0000</pubDate>
     </item>
   </channel>
 </rss>
